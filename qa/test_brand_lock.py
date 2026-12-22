@@ -28,7 +28,7 @@ def test_locked_trip_durations_and_routes():
 def test_only_surf_trip_has_surfboard():
     spec = read("brand/BRAND_SPEC.md")
     artwork = read("artwork/ARTWORK_REGISTER.md")
-    assert "Surf Trip only" in spec
+    assert "**Surf Trip only:**" in spec
     assert "Only Surf Trip RAW V8 contains a visible surfboard" in artwork
     assert "no surfboard appears" in spec.lower()
     assert "do not invent a board" in artwork.lower()
