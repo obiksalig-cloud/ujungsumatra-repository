@@ -1,28 +1,21 @@
-# RELEASE QA — UJUNG SUMATRA
+# RELEASE QA — UJUNG SUMATRA V1.2
 
-## Verified baseline from local master rollout
-- V15 safe grouped logo pack: 24 SVG derivatives.
-- V15 render equivalence: 24/24 PASS; maximum pixel delta 0; changed pixels 0.
-- RAW V8 masters: four source artworks preserved unchanged.
-- Poster export targets: four products in SVG layout, PNG/JPG 1080 × 1350 and A4 300 DPI formats.
-- QA report from local package: 56/56 checks passed.
+## Verified local master baseline
+- V15 safe-grouped logo pack: 24 SVG variants.
+- V15 source QA: 24/24 render-equivalent variants, zero changed pixels.
+- Four owner-approved RAW V8 sources remain byte-identical.
+- Four poster layouts: SVG, PNG/JPG 1080 × 1350, and A4 PNG/JPG 2480 × 3508 at 300 DPI.
+- Local regression test suite: **55/55 passed** on 22 December 2026.
+- Local asset manifest: 103 listed files with SHA-256 verification.
 
-## Regression checklist for future changes
-- [ ] No old brand name in active copy, metadata or poster lockups.
-- [ ] Exact tagline: WEST SIDES COASTAL.
-- [ ] Master logo geometry unchanged from V15.
-- [ ] Helvetica family used for all non-logo text.
-- [ ] Palette values unchanged.
-- [ ] Tidal Tile accent remains restrained and proprietary.
-- [ ] Product routes and durations match the locked portfolio.
-- [ ] RAW V8 source hashes match the approved manifest.
-- [ ] Poster PNG/JPG dimensions are 1080 × 1350.
-- [ ] A4 print exports are 2480 × 3508 px at 300 DPI.
-- [ ] SVG files parse and retain vector logo/text.
-- [ ] No fabric emboss/print/embroidery.
-- [ ] Surfboard emboss is subtle, perspective-aligned and clear of fin/rail/stringer.
-- [ ] Private Journey retains Aceh map and Aceh local attire.
-- [ ] ZIP integrity and SHA-256 manifest verified.
+## Current object-mark truth
+Only Surf Trip RAW V8 contains a visible surfboard. Its derivative carries one small approved V15 emblem. Island Trip, Jungle Escape and Private Journey do not show a surfboard; no artificial board or object mark is permitted. No brand mark is applied to clothing, maps, boats, cups, bags or scenery.
 
-## Known production caveats
-The V15 QA report states that semantic Illustrator layers are not fully reconstructed and physical merchandise proofs have not been supplied. Poster illustrations are embedded raster plates inside SVG layouts. These are known limitations, not failed QA checks. Large-format production and merchandise manufacturing require proof approval.
+## GitHub CI scope
+The repository contains text specifications and documentation tests. The workflow validates brand names, exact tagline, product routes/durations, object-mark rules and stale contradictory instructions. Binary image checks, RAW hash verification, image dimensions, DPI, poster SVG parsing and ZIP integrity are performed in the local V1.2 release runner because the binary assets are delivered separately, not Git-tracked.
+
+## Remaining production gates
+- Physical merchandise samples/proofs have not been supplied; production remains gated on proof approval.
+- Semantic Illustrator layer reconstruction is incomplete in the V15 source pack.
+- Live Instagram/Threads profile updates and publishing remain manual.
+- Final commercial itinerary, supplier capacity, prices, inclusions and safety plans must be confirmed before sale.
