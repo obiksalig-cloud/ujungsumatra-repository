@@ -31,7 +31,7 @@ def test_only_surf_trip_has_surfboard():
     assert "**Surf Trip only:**" in spec
     assert "Only Surf Trip RAW V8 contains a visible surfboard" in artwork
     assert "no surfboard appears" in spec.lower()
-    assert "do not invent a board" in artwork.lower()
+    assert "do not invent a board" in spec.lower()
 
 def test_no_fabric_branding():
     spec = read("brand/BRAND_SPEC.md").lower()
