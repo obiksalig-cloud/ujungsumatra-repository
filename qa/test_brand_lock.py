@@ -34,10 +34,12 @@ def test_only_surf_trip_has_surfboard():
     assert "do not invent a board" in artwork.lower()
 
 def test_no_fabric_branding():
-    for path in ("brand/BRAND_SPEC.md", "artwork/ARTWORK_REGISTER.md"):
-        text = read(path).lower()
-        assert "do not emboss" in text or "no emboss" in text
-        assert "sarung" in text and "peci" in text
+    spec = read("brand/BRAND_SPEC.md").lower()
+    artwork = read("artwork/ARTWORK_REGISTER.md").lower()
+    assert "do not emboss" in spec
+    assert "no logo emboss" in artwork
+    assert "sarung" in spec and "peci" in spec
+    assert "sarung" in artwork and "peci" in artwork
 
 def test_raw_v8_immutable_policy():
     artwork = read("artwork/ARTWORK_REGISTER.md")
@@ -47,10 +49,10 @@ def test_raw_v8_immutable_policy():
 def test_no_legacy_brand_name_in_active_docs():
     for path in ("README.md", "brand/BRAND_SPEC.md", "artwork/ARTWORK_REGISTER.md",
                  "operations/ROLLOUT_CHECKLIST.md", "qa/RELEASE_QA.md"):
-        assert not re.search(r"\\bAceh\\s+Bagus\\b", read(path), re.I)
+        assert not re.search(r"\bAceh\s+Bagus\b", read(path), re.I)
 
 def test_no_stale_object_mark_claims():
-    artwork = read("artwork/ARTWORK_REGISTER.md")
-    assert "Island Trip" in artwork and "no surfboard" in artwork
-    assert "Private Journey" in artwork and "no surfboard" in artwork
-    assert "Jungle Escape" in artwork and "no surfboard" in artwork
+    artwork = read("artwork/ARTWORK_REGISTER.md").lower()
+    assert "island trip" in artwork and "no surfboard" in artwork
+    assert "private journey" in artwork and "no surfboard" in artwork
+    assert "jungle escape" in artwork and "no surfboard" in artwork
