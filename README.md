@@ -1,16 +1,16 @@
 # UJUNG SUMATRA
 ## WEST SIDES COASTAL
 
-This repository is the source-controlled home for the approved Ujung Sumatra brand system.
+Source-controlled specification and QA home for the approved Ujung Sumatra brand system.
 
-### Change control
-This rebrand replaces only the previous brand name and tagline:
-- Brand name: **UJUNG SUMATRA**
+## Locked identity
+This is a name-and-tagline-only rebrand:
+- Brand: **UJUNG SUMATRA**
 - Tagline: **WEST SIDES COASTAL**
 
-All previously locked visual identity elements remain unchanged: approved V15 primary Mountain Crown logo geometry, palette, typography rules, composition, artwork language, Tidal Tile accent, emblem rules, merchandise rules and product structure.
+All approved V15 visual identity elements remain locked: master logo geometry and custom lettering, palette, Helvetica family for non-logo typography, layout, raw linocut/screen-print artwork language, Tidal Tile motif, object-mark rules and product architecture.
 
-### Locked products
+## Locked products
 | Product | Duration | Route / focus |
 |---|---:|---|
 | Surf Trip | 5 days | Lampuuk · Lhoknga · Aceh Jaya |
@@ -18,15 +18,27 @@ All previously locked visual identity elements remain unchanged: approved V15 pr
 | Jungle Escape | 3 days | Aceh Besar · River & Waterfall |
 | Private Journey | 5 days | Custom route in Aceh |
 
-### Repository structure
-- `brand/` — source-of-truth brand rules and approved logo references.
-- `artwork/` — raw artwork source register and export manifest.
-- `operations/` — rollout controls and publishing standards.
-- `qa/` — QA and regression requirements.
-- `release/` — versioned release notes and asset checksums.
+## Master assets
+- Official logo master: V15 Primary Mountain Crown / Ocean Teal.
+- Official local vector path: `01_BRAND_MASTER/LOGO_SVG_V15/UJUNG_SUMATRA_PRIMARY_MOUNTAIN_CROWN__OCEAN_TEAL__SAFE_LAYERED_V15.svg`.
+- Official local transparent PNG: `01_BRAND_MASTER/LOGO_PNG/UJUNG_SUMATRA_PRIMARY_MOUNTAIN_CROWN_OCEAN_TEAL_1600.png`.
+- Four owner-approved RAW V8 scene masters remain immutable.
+- Helvetica family applies to all non-logo text; the logo lettering is not converted.
 
-### Master source
-The approved local master rollout package contains the original V15 SVG pack, all four RAW V8 artworks, poster exports (SVG/PNG/JPG/A4), social kit, playbook, calendar and analytics tracker. This repository commit establishes the project and its locked specification; large binary export packs are retained as release artifacts outside the Git tree unless explicitly added to a later Git LFS/release-assets workflow.
+## Object-mark rules
+Only Surf Trip RAW V8 contains a visible surfboard. A single small V15 emblem is applied to a separate Surf Trip poster derivative only. Island Trip, Jungle Escape and Private Journey do not contain a surfboard; do not invent boards or add unrelated object marks. No logos are embossed, printed or embroidered on clothing.
 
-### Status
-Initial repository bootstrap. No live social account has been modified or published to.
+## Repository structure
+- `brand/` — source-of-truth brand rules.
+- `artwork/` — immutable RAW V8 register and export requirements.
+- `operations/` — rollout checklist.
+- `qa/` — regression suite and release checks.
+- `release/` — versioned release notes.
+
+## Release asset boundary
+The full local V1.2 master rollout and artwork export archives contain the V15 SVG/PNG logos, four RAW V8 masters, poster SVG/PNG/JPG, A4 print exports, social kit, playbook, calendar, analytics workbook, previews and manifests. They are distributed separately as ZIP files; this Git repository currently tracks documentation and regression tests, not the binary artwork payloads.
+
+## Current release
+V1.2 quality hardening is the current local master. PR #1 established the repository documentation baseline; PR #2 adds V1.2 object-mark corrections and documentation regression tests.
+
+Live Instagram/Threads changes, physical merchandise proof approval, and commercial supplier/safety checks remain separate release gates.
