@@ -34,11 +34,30 @@ Only Surf Trip RAW V8 contains a visible surfboard. A single small V15 emblem is
 - `operations/` — rollout checklist.
 - `qa/` — regression suite and release checks.
 - `release/` — versioned release notes.
+- `scripts/release_qa.py` — deterministic repository documentation and tracked-SVG validation.
+- `.github/workflows/brand-lock-tests.yml` — unified CI workflow for regression tests and release QA.
 
-## Release asset boundary
-The full local V1.2 master rollout and artwork export archives contain the V15 SVG/PNG logos, four RAW V8 masters, poster SVG/PNG/JPG, A4 print exports, social kit, playbook, calendar, analytics workbook, previews and manifests. They are distributed separately as ZIP files; this Git repository currently tracks documentation and regression tests, not the binary artwork payloads.
+## Quality checks
+Run locally with Python 3.12 or later:
 
-## Current release
-V1.2 quality hardening is the current local master. PR #1 established the repository documentation baseline; PR #2 adds V1.2 object-mark corrections and documentation regression tests.
+```bash
+python -m pip install pytest
+python -m pytest -q qa/test_brand_lock.py
+python scripts/release_qa.py
+```
 
-Live Instagram/Threads changes, physical merchandise proof approval, and commercial supplier/safety checks remain separate release gates.
+GitHub Actions runs both checks on pull requests targeting `main` and pushes to `main` or `release/**`. The workflow can also be started manually.
+
+The release validator checks required documentation, exact locked brand tokens, product routes and durations, scene/object-mark rules, export dimensions and XML parsing for SVG files tracked in Git. Missing binary artwork is reported as a warning because the approved V15/RAW V8 archives are distributed separately. This repository CI does not claim pixel-equivalence, binary hash, image-DPI, physical-proof, live-social, route-safety or commercial-readiness validation.
+
+## Asset custody
+The four approved RAW V8 masters and V15 logo/export packages are controlled release assets. Store their immutable originals in the separately managed master archive. Before any production handoff, generate and review a SHA-256 manifest for the actual archive files. Do not invent or infer hashes from filenames or this register.
+
+## Release gates
+A passing automated check is not approval to publish or manufacture. Complete [operations/ROLLOUT_CHECKLIST.md](operations/ROLLOUT_CHECKLIST.md), review [qa/RELEASE_QA.md](qa/RELEASE_QA.md), and obtain owner approval for physical proofs and operational/safety gates.
+
+## Contribution policy
+- Keep locked master artwork unchanged.
+- Make documentation and automation changes in a feature branch and pull request.
+- Do not merge automatically while required checks or owner review are unresolved.
+- Record any approved identity revision as a new version with an explicit change log.
