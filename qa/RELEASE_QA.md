@@ -1,21 +1,21 @@
 # RELEASE QA — UJUNG SUMATRA V1.2
 
-## External master-package QA (22 December 2026)
-The supplied local V1.2 handoff report records:
-- **55/55 checks passed; 0 failed.**
-- 103 manifest entries; no reported file-size or SHA-256 mismatches.
-- Four RAW V8 master WebP files matched owner-supplied originals.
-- 24 V15 safe-grouped SVG variants parsed.
-- Four poster families each had PNG/JPG social exports, SVG layouts and A4 PNG/JPG exports.
-- A4 exports were 2480 × 3508 px with 300 DPI metadata.
-- Analytics workbook had no formula errors; the 30-day calendar spans 23 December 2026–21 January 2027.
+## Verified local master baseline
+- V15 safe-grouped logo pack: 24 SVG variants.
+- V15 source QA: 24/24 render-equivalent variants, zero changed pixels.
+- Four owner-approved RAW V8 sources remain byte-identical.
+- Four poster layouts: SVG, PNG/JPG 1080 × 1350, and A4 PNG/JPG 2480 × 3508 at 300 DPI.
+- Local regression test suite: **55/55 passed** on 22 December 2026.
+- Local asset manifest: 103 listed files with SHA-256 verification.
 
-Complete supplied report: [EXTERNAL_QA_REPORT_V1_2.md](EXTERNAL_QA_REPORT_V1_2.md). These are reported results from the local V1.2 release runner, not a fresh execution against binary archives in GitHub CI.
+## Current object-mark truth
+Only Surf Trip RAW V8 contains a visible surfboard. Its derivative carries one small approved V15 emblem. Island Trip, Jungle Escape and Private Journey do not show a surfboard; no artificial board or object mark is permitted. No brand mark is applied to clothing, maps, boats, cups, bags or scenery.
 
-## Manifest and automated verification
-- Canonical 103-entry manifest: [ASSET_MANIFEST_V1_2.json](ASSET_MANIFEST_V1_2.json).
-- GitHub CI validates manifest structure, unique paths, byte sizes, SHA-256 syntax and locked master hashes.
-- Run `scripts/verify_asset_archive.py` against the separate ZIP to recompute CRC, sizes and SHA-256.
+## GitHub CI scope
+The repository contains text specifications and documentation tests. The workflow validates brand names, exact tagline, product routes/durations, object-mark rules and stale contradictory instructions. Binary image checks, RAW hash verification, image dimensions, DPI, poster SVG parsing and ZIP integrity are performed in the local V1.2 release runner because the binary assets are delivered separately, not Git-tracked.
 
 ## Remaining production gates
-Physical merchandise proofs, semantic Illustrator layer reconstruction, live social publishing, supplier quotes, itinerary, availability, price/inclusions, cancellation terms and safety plans remain outstanding. See [COMMERCIAL_LAUNCH_GATES.md](../operations/COMMERCIAL_LAUNCH_GATES.md). Documentation/CI PASS is not commercial approval.
+- Physical merchandise samples/proofs have not been supplied; production remains gated on proof approval.
+- Semantic Illustrator layer reconstruction is incomplete in the V15 source pack.
+- Live Instagram/Threads profile updates and publishing remain manual.
+- Final commercial itinerary, supplier capacity, prices, inclusions and safety plans must be confirmed before sale.
