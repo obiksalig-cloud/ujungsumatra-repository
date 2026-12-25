@@ -1,41 +1,42 @@
 # UJUNG SUMATRA — WEST SIDES COASTAL
-## Operations System V3 — Start Here
+## Start Here — Own BPW Operations V4
 
-Open in this order:
-1. `01_OWNER_CONTROL/OBIK_COMMAND_CENTER_V3.md`
-2. `02_SUPPLIER_RFQ/QUOTATION_PLAYBOOK_V3.md`
-3. `04_FINANCE_HPP/HPP_AND_QUOTE_CONTROL_V3.md`
-4. `05_PEOPLE_CREW/MANPOWER_RACI_V3.md`
-5. `07_LEGAL_SAFETY/TRIP_RELEASE_GATE_V3.md`
+**Current business decision:** the CV will operate as its own BPW under KBLI 2025 79121, subject to notarial completion and verified OSS licensing. The earlier partner-BPW-as-seller-of-record model is superseded.
 
-Priority: Surf Trip → Sabang Private → Pulau Banyak → Simeulue → Jungle last.
+## Open in this order
+1. 01_OWNER_CONTROL/OWN_BPW_OPERATING_MODEL_V4.md
+2. 07_LEGAL_SAFETY/CV_NOTARY_APPROVAL_CHECKLIST_V4.md
+3. 07_LEGAL_SAFETY/KBLI_79121_COMPLIANCE_V4.md
+4. 05_PEOPLE_CREW/PRODUCT_CATALOG_COMPLIANCE_V4.md
+5. 01_OWNER_CONTROL/WORKFLOW_CALIBRATION_V4.md
+6. 04_FINANCE_HPP/OWN_BPW_CASHFLOW_REVENUE_MODEL_V4.md
+7. 01_OWNER_CONTROL/BRAND_ASSET_CUSTODY_V4.md
+8. 07_LEGAL_SAFETY/TRIP_RELEASE_GATE_V3.md
 
-Workflow: Obik Cockpit → Manual Quote Queue → send RFQ → Supplier Quote Log → technical/safety verification → HPP → Gate Checklist.
+## Commercial priority
+Surf Trip → Sabang Private / Island Trip → Pulau Banyak → Simeulue → Jungle Escape last.
 
-Limits: max 3 active priorities; max 5 supplier contacts per batch; two deep-work blocks/day; reminder day 2 and day 5 then park; one complex trip at a time.
+## Legal and booking stop
+The CV is not independently verified as ready to trade in this workspace. Owner-reported notary readiness is not equivalent to a signed deed, updated SKT, NIB/OSS KBLI 79121 and verified business licensing. No customer deposit, public live price or booking confirmation until the applicable legal, supplier, HPP, insurance and safety gates PASS.
 
-No customer deposit until seller of record, invoice/payment/refund responsibility, written supplier confirmations, sourced HPP, cancellation, insurance, technical operators and emergency controls pass.
+## Automation
+AI may prepare, compare, calculate, remind and flag. Obik approves customer price, contract, payment, supplier acceptance, refunds and public claims. Datok controls surf technical decisions; named specialist operators control boat, dive and fishing safety. No autonomous payment or booking release.
 
-## Folder Map
-The workbook tab **Folder Map** is the canonical directory guide. Use these exact folders:
+## Brand and artwork
+Master identity and RAW artwork are read-only. Current source of truth is brand/BRAND_SPEC.md and artwork/ARTWORK_REGISTER.md. No master SVG/RAW file may be changed. CI blocks changes to brand/ and artwork/ paths. See 01_OWNER_CONTROL/BRAND_ASSET_CUSTODY_V4.md.
+
+## Folder map
 - 00_START_HERE — navigation and status.
-- 01_OWNER_CONTROL — Obik's command center, decisions and weekly review.
-- 02_SUPPLIER_RFQ — supplier requests and written replies, separated by destination.
+- 01_OWNER_CONTROL — owner control, own-BPW model, brand custody and calibrated workflow.
+- 02_SUPPLIER_RFQ — supplier requests and written replies by destination.
 - 03_DESTINATION_SOP — approved routes, access, local rules and destination procedures.
-- 04_FINANCE_HPP — quotes, costs, payment reconciliation and trip P&L.
-- 05_PEOPLE_CREW — role descriptions, day rates, written agreements and competency records.
-- 06_SALES_CRM — customer inquiries, quotes, bookings, consent and refunds.
-- 07_LEGAL_SAFETY — OSS/KBLI, seller of record, insurance, emergency and release gates.
-- 08_TRIP_DELIVERY — manifest, rooming list, runsheet, actual expenses and incident logs.
+- 04_FINANCE_HPP — quotation, HPP, payment reconciliation and trip P&L.
+- 05_PEOPLE_CREW — roles and product-catalogue compliance.
+- 06_SALES_CRM — customer enquiries, quotes, bookings, consent and refunds.
+- 07_LEGAL_SAFETY — deed, OSS/KBLI, insurance, emergency and release gates.
+- 08_TRIP_DELIVERY — manifest, rooming list, run sheet, actual expenses and incident logs.
 - 09_MARKETING — approved product pages, content and analytics.
-- 10_QA_RELEASE — tests, changes and approved release notes.
-- Existing brand/ and artwork/ remain locked and untouched.
+- 10_QA_RELEASE — tests, change log and evidence manifest.
+- brand/ and artwork/ — locked source specifications and artwork register only.
 
-## Folder ownership
-- 00_START_HERE, 01_OWNER_CONTROL, 04_FINANCE_HPP, 06_SALES_CRM, 07_LEGAL_SAFETY, 09_MARKETING, 10_QA_RELEASE — Obik.
-- 02_SUPPLIER_RFQ — Obik, technical verification by Datok.
-- 03_DESTINATION_SOP — Datok technical / Obik commercial.
-- 05_PEOPLE_CREW — Obik; Datok advises technical roles.
-- 08_TRIP_DELIVERY — Datok field / Obik back office.
-
-File naming: [DEST]-[TYPE]-[SUPPLIER]-[YYYYMMDD]-[VERSION].[ext].
+File naming: DEST-TYPE-SUPPLIER-YYYYMMDD-VERSION.ext.
