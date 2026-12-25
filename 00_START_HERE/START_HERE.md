@@ -13,11 +13,14 @@
 7. 01_OWNER_CONTROL/BRAND_ASSET_CUSTODY_V4.md
 8. 07_LEGAL_SAFETY/TRIP_RELEASE_GATE_V3.md
 
+## Daily command sequence
+Open the working Master HPP workbook and use Obik Cockpit → Manual Quote Queue → Supplier Quote Log → Supplier Scorecard → HPP → Trip Release Gate. The previous workbook remains the financial working file; the V4 files define the own-BPW legal/cash-control additions.
+
 ## Commercial priority
 Surf Trip → Sabang Private / Island Trip → Pulau Banyak → Simeulue → Jungle Escape last.
 
 ## Legal and booking stop
-The CV is not independently verified as ready to trade in this workspace. Owner-reported notary readiness is not equivalent to a signed deed, updated SKT, NIB/OSS KBLI 79121 and verified business licensing. No customer deposit, public live price or booking confirmation until the applicable legal, supplier, HPP, insurance and safety gates PASS.
+The CV is not independently verified as ready to trade in this workspace. Owner-reported notary readiness is not equivalent to a signed deed, updated SKT, NIB/OSS KBLI 79121 and verified business licensing. No customer deposit, public live price or booking confirmation until applicable legal, supplier, HPP, insurance and safety gates PASS.
 
 ## Automation
 AI may prepare, compare, calculate, remind and flag. Obik approves customer price, contract, payment, supplier acceptance, refunds and public claims. Datok controls surf technical decisions; named specialist operators control boat, dive and fishing safety. No autonomous payment or booking release.
