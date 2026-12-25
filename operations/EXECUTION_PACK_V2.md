@@ -1,5 +1,7 @@
 # Ujung Sumatra — Execution Pack V2
 
+> **ARCHIVE / HISTORICAL REFERENCE.** Commercial priority, destination research and trip-duration hypotheses remain useful. Any old seller-of-record or agency-only assumptions are superseded. The current chosen model is the CV's own BPW under KBLI 2025 79121, subject to V4 legal release gates. See 01_OWNER_CONTROL/OWN_BPW_OPERATING_MODEL_V4.md and 07_LEGAL_SAFETY/CV_NOTARY_APPROVAL_CHECKLIST_V4.md.
+
 **Brand lock:** UJUNG SUMATRA / WEST SIDES COASTAL. No logo, artwork, palette, master identity or tagline changes are part of this operations update.
 
 **Date:** 25 December 2026  
@@ -17,7 +19,7 @@ This priority concerns commercial focus; each destination still requires its own
 
 ## 2. Pulau Banyak duration decision
 
-Use **4H3M from Singkil** as the initial standard product format because it appears repeatedly in public competitor offers and has published January 2027 departures. This is a market-alignment hypothesis, not proof that it is the most-sold; competitor transaction data is not public.
+Use 4H3M from Singkil as the initial standard product format because it appears repeatedly in public competitor offers. This is a market-alignment hypothesis, not proof that it is the most-sold.
 
 - 3H2M: short/private option only when ferry times and transfers permit a safe itinerary.
 - 4H3M: standard group offer; exactly three nights must be included in the supplier quote.
@@ -27,30 +29,23 @@ Use **4H3M from Singkil** as the initial standard product format because it appe
 ## 3. Simeulue duration decision
 
 - 5H4M: entry offer for time-limited surfers.
-- 7D6N: primary signature-duration hypothesis, allowing more surf sessions and one weather/recovery buffer.
-- 8D7N/10+ nights: custom crew stay or group takeover only when demand and room allocation support it.
+- 7D6N: signature-duration hypothesis, allowing more surf sessions and one weather/recovery buffer.
+- 8D7N/10+ nights: custom group stay only when demand and room allocation support it.
 
-Seven-day competitor trips exist, but the public evidence does not establish which duration has the highest sales. Never promise a fixed number of surfable days or wave quality.
+Public competitor offers do not establish which duration has the highest sales. Never promise a fixed number of surfable days or wave quality.
 
 ## 4. Team and workload
 
-- **Obik:** owner, overall operations, back office, CRM, quotation/HPP, finance control, partner contracts, AI/system operations and release approval.
-- **Datok:** professional surf guide and Ujung Sumatra trip lead; surf-level assessment, surf briefing, guest headcount, local guide coordination and incident escalation.
-- **Project/day-rate crew:** assistant guide, driver, cleaner and helper, assigned only when needed and when those services are not already included by a supplier.
+- Obik: owner, overall operations, back office, CRM, quotation/HPP, finance control, contracts, AI/system and release approval.
+- Datok: professional surf guide and Ujung Sumatra trip lead; surf-level assessment, briefing, headcount, local-guide coordination and incident escalation.
+- Project crew: assistant guide, driver, cleaner and helper, only when needed and not already included by a supplier.
 
-Datok's surf-guide role does not make him a dive instructor, skipper or fishing captain. Qualified dive, boat, fishing and local technical operators retain technical decision authority.
+Datok's surf-guide role does not make him a dive instructor, skipper or fishing captain. Qualified dive, boat, fishing and local technical operators retain technical authority.
 
-**Capacity rule:** one complex trip at a time until a named back-office standby and alternate trip lead exist. Obik must not be the only emergency contact while simultaneously leading an on-site trip.
+**Capacity rule:** one complex trip at a time until a named back-office standby and alternate trip lead exist.
 
-## 5. Execution assets
+## 5. Release rule
 
-- Pulau Banyak supplier acquisition: `operations/PULAU_BANYAK_RFQ_V2.md`
-- Simeulue partner rate-card: `operations/SIMEULUE_PARTNERSHIP_V2.md`
-- HPP and labour rules: `operations/MASTER_HPP_TEAM_V2.md`
-- Master workbook and DOCX working pack are supplied separately in the ChatGPT conversation.
+A product moves to READY FOR CONTROLLED PILOT only when each applicable gate has dated evidence, owner and reviewer. A completed template alone is not evidence.
 
-## 6. Release rule
-
-A product may move from `HOLD` to `READY FOR CONTROLLED PILOT` only when every applicable gate has dated evidence, a named owner and a reviewer. A completed template alone is not evidence.
-
-No customer deposit or live booking until legal scope, seller-of-record, supplier rates, cancellation terms, HPP, crew, activity specialist, insurance and emergency controls are verified.
+No customer deposit or live booking until the CV's own legal status, seller-of-record, supplier rates, cancellation terms, HPP, crew, activity specialist, insurance and emergency controls are verified.
