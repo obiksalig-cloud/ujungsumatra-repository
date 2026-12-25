@@ -1,33 +1,36 @@
-# Trip Release Gate V4 — no bypass
+# Trip Release Gate V4 — Own BPW / No Bypass
 
-A trip is not ready for sale or deposit merely because a supplier has replied or an HPP sheet produces a price.
+The CV is intended to be the customer-facing BPW seller of record after legal release. A supplier reply or an HPP calculation is not a release.
 
-## A. Business-level legal release
-HOLD until evidence exists for:
-1. Actual business model and current KBLI 2025 classification based on the activity actually performed.
-2. Live OSS record: legal entity, NIB, risk level, required licensing/Standard Certificate and effective status.
-3. Seller of record, customer contracting party, invoice issuer, payment recipient and refund/cancellation liability.
-4. Applicable Permenpar standard, self-assessment and compliance evidence. For KBLI 79121, check the medium-high-risk standard, including facilities, HR, products, insurance and management requirements.
-5. Any partner acting as seller of record: verify its entity, licence, contract, insurance, payment and operational responsibility. A partner licence cannot be borrowed informally.
+## A. Company-level legal release
+HOLD until dated evidence exists for:
+1. CV deed/current amendment, AHU/SABU profile and current SKT.
+2. Active/passive partner roles, signatory powers and documented understanding of komplementer personal liability.
+3. NIB, NPWP, registered address and live OSS account.
+4. KBLI 2025 79121 risk level and current PB/Standard Certificate route/status.
+5. Permenpar 6/2025 self-assessment, office/facility evidence and LSPr certification plan.
+6. Written Disbudpar/LSPr interpretation of the more-than-five packages and at-least-three self-developed-package requirement.
+7. Customer contract, CV invoice, dedicated CV account, deposit/refund/cancellation responsibility and complaint handling.
 
 ## B. Product and supplier release
-HOLD until dated evidence exists for:
-1. Customer-facing package specification, exact duration, route, inclusions/exclusions, price and transport/accommodation details.
-2. Dated supplier quote, identity, capacity, inclusion/exclusion, backup, cancellation/weather terms and expiry.
-3. Transport schedule, realistic buffer and confirmed booking channel.
-4. Activity specialist and competency appropriate to the activity.
-5. Vessel, skipper/crew, safe capacity, lifejackets, communication, first aid and weather/no-go rule.
-6. Insurance wording covering the actual activity, geography, guest, crew and evacuation as applicable.
-7. Sourced HPP, payment fee, CAC, overhead, labour, taxes and contribution; unknown inputs remain UNKNOWN, not zero.
+HOLD until evidence exists for:
+1. Package SKU, exact duration/nights, route, itinerary, inclusions/exclusions, price, transport and accommodation.
+2. Dated supplier quotes, verified identities, capacity, scope, expiry, backup and cancellation/weather terms.
+3. Transport/ferry/flight schedule and realistic buffer.
+4. Activity specialist competence and scope.
+5. Vessel/skipper/crew, safe capacity, lifejackets, communication, first aid and weather/no-go rules.
+6. Guest travel-insurance wording and operator/guide/crew cover where required.
+7. Sourced HPP, payment fee, CAC, overhead, labour, tax and contribution; unknown inputs remain UNKNOWN, never zero.
 8. Named crew, written engagement, competency, insurance and backup.
-9. Emergency/evacuation plan, guest consent, manifest, medical/suitability screening where relevant and incident record.
-10. Supplier and customer contract alignment, payment milestones, refund/cancellation and complaint handling.
+9. Emergency/evacuation plan, nearest medical contacts, consent, guest manifest and incident process.
+10. Customer/supplier contract alignment and payment milestones; supplier advances must not expose the CV to unbacked refunds.
 
-## C. Activity-specific hold
-- Diving, fishing and wildlife activities remain HOLD until current permits/permissions, specialist credentials, equipment, insurance, local rules and emergency capability are independently verified.
-- Surfing and snorkelling remain HOLD for a given trip until guest ability/fitness, guide ratio, sea state, rescue plan, lifejackets where relevant and weather decision authority are documented.
+## C. Activity-specific holds
+- Diving, fishing and wildlife remain HOLD until permits/permissions, specialist credentials, equipment, insurance, local rules and emergency capability are independently verified.
+- Surf and snorkelling remain HOLD for each departure until participant suitability, guide ratio, sea-state, rescue plan, equipment and technical no-go authority are documented.
+- A 79121 BPW licence does not grant permission to directly operate a boat, dive centre, fishing vessel or passenger transport. Contract the appropriately authorised provider unless separate activity licences are obtained.
 
 ## D. Evidence and approvals
-Each gate item must have an evidence ID, file/link, source, date, expiry/review date, preparer and reviewer. Status values are PASS / FAIL / NOT VERIFIED. No blank means PASS. No verbal assurance means PASS. Any material supplier, itinerary, activity, price, legal or insurance change reopens the affected gate.
+Each gate item requires evidence ID, file/link, source, date, expiry/review date, preparer and reviewer. Status values: PASS / FAIL / NOT VERIFIED. No blank or verbal assurance equals PASS. Material legal, supplier, itinerary, price, insurance or activity changes reopen affected gates.
 
-A safety/legal failure cannot be offset by a cheaper price, a high supplier score or customer pressure. Do not accept deposits or issue a live booking confirmation while any mandatory business-level legal gate is FAIL or NOT VERIFIED.
+Do not accept a deposit or issue a live booking confirmation while mandatory company-level or trip-specific gates are FAIL or NOT VERIFIED. A safety/legal failure cannot be offset by lower price, higher supplier score or customer pressure.
