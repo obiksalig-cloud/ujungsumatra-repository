@@ -1,80 +1,104 @@
-# KBLI 79121 Compliance & Launch Readiness — V4
+# KBLI 79121 & Own-BPW Compliance — V4
 
-**Status: LEGAL HOLD — verify the actual OSS record and business model before any public sale or customer deposit.**
+**Chosen model:** CV Ujung Sumatra operates as its own Biro Perjalanan Wisata (BPW) under KBLI 2025 79121, subject to notarial completion and verified OSS licensing.  
+**Status: PRE-LAUNCH / LEGAL HOLD.** The owner reports that deed/CV alignment is ready for approval. The deed, current SKT, NIB and live OSS record have not been independently inspected here.
 
-This is an operational control note, not a legal opinion. It is based on the current published Ministry of Tourism standard and OSS KBLI pages checked on 25 December 2026. The actual KBLI, risk level, licensing path and effective status must be confirmed against Ujung Sumatra's legal entity and live OSS account, with the provincial tourism authority or qualified Indonesian licensing counsel.
+This is an operating checklist, not a legal opinion. The notary, OSS/DPMPTSP and provincial tourism authority must confirm implementation against the CV's actual records.
 
-## 1. Classify the actual business model before choosing a KBLI
+## 1. Why 79121 matches the chosen model
 
-The activities described for Ujung Sumatra include designing/packaging and selling its own surf, island-hopping and marine travel packages. That activity appears aligned with **KBLI 2025 79121 — Aktivitas Biro Perjalanan Wisata**, whose official OSS description includes planning and packaging domestic travel packages, nature tourism and sports tourism, selling/organising packages, guides, transport and accommodation arrangements.
+The CV will plan and package travel components, set package prices, contract with customers, issue invoices and sell itineraries under Ujung Sumatra. This activity aligns with KBLI 2025 79121 — Aktivitas Biro Perjalanan Wisata. OSS describes the 2025 subgroup 7912 as arranging, composing and marketing tour packages and distinguishes it from travel-agent sales activity under subgroup 7911.
 
-If Ujung Sumatra instead only acts as an intermediary selling another licensed tour operator's packages without designing/organising its own packages, the travel-agent classification may differ. OSS lists KBLI 2025 **79110 — Aktivitas Agen Perjalanan Wisata**. Do not choose the code from the brand name or the word "agent"; map the actual contract, customer-facing role, package design, payment flow and seller-of-record.
+Do not use KBLI 79110 as the principal model if the CV is designing and selling its own packages. Do not use a partner BPW as seller of record as the default plan; the CV is intended to contract with customers after its legal release.
 
-Official references:
-- OSS KBLI 2025 79121: https://oss.go.id/id/kbli/detail/f044765c-5901-4b02-9ce9-d65d0ba5279c
-- OSS KBLI 2025 79110: https://oss.go.id/id/kbli/detail/2309072c-c423-4879-a9c9-e063c95ae5bb
-- Permenpar No. 6 Tahun 2025 (BPK): https://peraturan.bpk.go.id/Download/393675/permenpar-no-6-tahun-2025.pdf
+References:
+- OSS KBLI 2025 subgroup 7912: https://oss.go.id/id/kbli/detail/7f475fde-a65f-5c17-b4ef-1367a7bdca42
+- OSS KBLI 79121 detail/conversion 1:1: https://oss.go.id/id/kbli/detail/f044765c-5901-4b02-9ce9-d65d0ba5279c
+- PP 28/2025, which replaced PP 5/2021: https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025
 
-## 2. Material regulatory finding — KBLI 79121
+## 2. Risk and standard for KBLI 79121
 
-Permenpar No. 6 Tahun 2025, Annex I, classifies KBLI 79121 as **medium-high risk** and sets business standards for facilities, human resources, production and management. This is a material gap that must be closed in the launch plan; a generic NIB or a draft SOP alone is not proof of full compliance.
+Permenpar No. 6 Tahun 2025, Annex I, lists KBLI 79121 as **medium-high risk**. The standard covers facilities, human resources, production and management. It requires a self-assessment and a verification path through OSS. Article 5 requires the Tourism Business Standard Certificate within the prescribed period of one year after the business licence is verified, subject to the live OSS process and any applicable transitional rules.
 
-The published standard includes:
-- A self-assessment readiness document covering facilities, human resources, production and management.
-- NIB and applicable risk-based business licensing / Standard Certificate through OSS; follow the exact status and verification steps shown in the current OSS account.
-- The regulation states the tourism business standard certificate is required within the prescribed period after the business permit is verified; confirm the applicable transition/deadline and status with OSS/authority rather than assuming it.
-- The detailed standard includes office/reception and staff facilities, clean toilet, communication facilities, safe electrical installation, prayer room, waste separation and parking/maintenance controls.
-- HR controls include local-community partnership, relevant competency certification, training and staff performance assessment.
-- Employee health and accident insurance is part of the standard.
-- Documented information for nearest doctor, clinic or hospital is required.
-- Organisational structure, job descriptions, current business plan and current SOPs must be documented.
-- Production requirements include minimum reservation/sales services and **more than five tour packages, with at least three self-developed packages**. Read literally, more than five means at least six. Confirm how this applies to the proposed launch stage with the authority before relying on a smaller initial catalogue.
-- Each marketed package must show its name, duration, route/itinerary, price, transport mode, accommodation type and travel insurance protection.
-- Tour guides and the tour leader must have the required insurance protection.
-- Booking/sales correspondence and transaction records must be orderly and retained for the period specified by the regulation (the standard refers to at least one to three years).
-- Customer/supplier databases, first-aid programme, complaint handling, operational SOPs, continuous improvement and internal audit evidence must be maintained.
+Key requirements include:
+- Self-assessment covering facilities, HR, production and management.
+- Office identity, work/admin space, P3K/APAR, clean water, secure storage and documented office/address rights.
+- Reception/work space, staff area, clean toilet, communication facilities, safe electrical installation, prayer facility, waste separation, parking and cleaning/maintenance.
+- Employee health and accident protection, relevant competencies, local-community involvement, training and performance review.
+- Current organisational structure, job descriptions, business plan and documented SOPs.
+- Documented access to nearest doctors, clinics and hospitals.
+- Customer/supplier database, P3K programme, customer communication, complaint handling, operational controls, continuous improvement and internal-audit records.
+- **More than five tour packages, with at least three self-developed packages.** Read literally, more than five means at least six. Four brand families do not automatically prove compliance.
+- Every package must state name, duration, route/itinerary, price, transport mode, accommodation type and guest travel-insurance protection.
+- Tour guides and tour leaders must have required insurance protection.
+- Booking/sales correspondence and transaction records must be orderly and retained for the period required by the standard (one to three years as applicable).
 
-**Important portfolio implication:** the four locked products are the current approved product foundation. Coffee & Coastal Origins and Heritage & West Coast Escape are only development candidates, not yet approved products. Do not count concepts as compliant products. The six-package / three-self-developed standard is a legal verification item and a potential launch blocker, not a reason to rush six unvalidated products to market.
+Official standard (Annex I, pages 190–196):
+https://peraturan.bpk.go.id/Download/393675/permenpar-no-6-tahun-2025.pdf
 
-## 3. Evidence register — no assumed compliance
+## 3. CV deed and partner liability
 
-For each item below, record: requirement ID, applicable/not applicable decision, evidence filename/link, issuing party, issue date, expiry/review date, owner, reviewer, status and corrective action.
+Permenkum No. 24 Tahun 2026, effective 3 November 2026, governs CV registration and amendments and supersedes Permenkum 25/2025 for these services:
+https://peraturan.bpk.go.id/Details/360022/permenkum-no-24-tahun-2026-layanan-di-bidang-badan-usaha
 
-| ID | Evidence required | Owner | Gate |
+The regulation defines a CV as a partnership with one or more komanditer and one or more komplementer partners. A komplementer may act for and on behalf of the CV and is jointly/severally liable to third parties up to personal assets (Article 100).
+
+Important timelines:
+- New CV establishment registration: within 60 calendar days of signing the establishment deed (Article 104).
+- CV articles amendment, including activity, address, partners, management or term: register within 30 calendar days of signing the amendment deed (Articles 108–109).
+
+If Harry becomes the active/komplementer partner, he must understand and accept the personal-liability consequence before signing. The deed, real authority and actual conduct must align. A passive partner should not be treated as the de facto manager or signing representative. Insurance and contract indemnities reduce exposure but do not automatically remove statutory liability.
+
+See 07_LEGAL_SAFETY/CV_NOTARY_APPROVAL_CHECKLIST_V4.md.
+
+## 4. Office and field-office evidence
+
+The proposed arrangement is Banda Aceh as commercial/admin gateway and Lampuuk/Lhoknga as the surf field base with a partner camp/cottage. Before relying on a co-located office:
+- Obtain a written right-to-use/lease/operating agreement from the property owner/operator.
+- Confirm the registered CV address and whether the field office needs a separate registered branch/location or OSS/address entry.
+- Inventory the required facilities: sign, reception/admin area, work area, staff area, toilet, P3K, APAR, clean water, secure storage, electricity, communications, prayer area, waste bins and parking.
+- Ask Disbudpar/OSS verifier whether the shared partner site is acceptable. Do not infer acceptance from a verbal assurance.
+
+## 5. Product-count compliance
+
+Current four locked master families remain unchanged. Two additional commercial itinerary proposals are prepared as separate working SKUs, not new brand identities:
+1. ST-ACE-01 — existing Surf Trip, Lampuuk/Lhoknga/Aceh Jaya, 5 days.
+2. IT-WEH-01 — existing Island Trip, Pulau Weh, 4 days.
+3. PB-ISL-01 — proposed Pulau Banyak Expedition, 4H3M from Singkil.
+4. SIM-SURF-01 — proposed Simeulue Surf Expedition, 7D6N.
+5. PJ-ACE-01 — existing Private Journey, 5 days/custom route, subject to operational release.
+6. JE-ACE-01 — existing Jungle Escape, 3 days, last commercial priority.
+
+This is a **candidate catalogue**, not proof that six packages are already actively organised or bookable. Obtain written interpretation from Disbudpar Aceh / the appointed verifier and LSPr on whether distinct route SKUs under the same brand family count as separate packages and what evidence proves "buatan sendiri". See 05_PEOPLE_CREW/PRODUCT_CATALOG_COMPLIANCE_V4.md.
+
+## 6. Evidence register
+
+| ID | Evidence required | Owner | Status |
 |---|---|---|---|
-| REG-01 | Legal entity, NIB, exact KBLI 2025, risk level and OSS status | Obik | HOLD |
-| REG-02 | Written confirmation of seller of record, contracting party, invoice issuer, payment recipient and refund liability | Obik | HOLD |
-| REG-03 | Self-assessment and applicable Standard Certificate/verification evidence | Obik | HOLD |
-| REG-04 | Office/address rights, visible business identity, reception/admin area, toilet, communications, safe electrical, prayer room, waste and parking evidence | Obik | HOLD |
-| REG-05 | First-aid kit, APAR, clean water and secure storage inspection | Obik + Datok | HOLD |
-| REG-06 | Organisation chart, role descriptions, training/competency evidence and staff insurance | Obik | HOLD |
-| REG-07 | Nearest clinic/doctor/hospital list and destination-specific evacuation contacts | Datok + Obik | HOLD |
-| REG-08 | Approved package catalogue; six-package rule and three self-developed rule assessed with authority | Obik | HOLD |
-| REG-09 | Required package information and guest travel insurance evidence | Obik | HOLD |
-| REG-10 | Guide and tour-leader engagement plus required insurance | Obik | HOLD |
-| REG-11 | Customer/supplier database, booking correspondence, transaction retention and complaint SOP | Obik | HOLD |
-| REG-12 | Internal audit schedule and corrective-action log | Obik | HOLD |
+| LEG-01 | Current CV deed/amendment, AHU/SABU profile and SKT | Obik / notary | NOT VERIFIED |
+| LEG-02 | Active/passive partner roles, signatory powers and personal-liability acknowledgement | Obik / notary | NOT VERIFIED |
+| LEG-03 | NIB, NPWP and live OSS profile | Obik / notary | NOT VERIFIED |
+| LEG-04 | KBLI 2025 79121 and risk/PB/Standard Certificate route | Obik / OSS adviser | NOT VERIFIED |
+| LEG-05 | Self-assessment and LSPr certificate plan | Obik | NOT VERIFIED |
+| LEG-06 | Registered office and field-office use rights/facility proof | Obik | NOT VERIFIED |
+| LEG-07 | Organisation, job descriptions, staff/guide competencies and applicable insurance | Obik / Datok | NOT VERIFIED |
+| LEG-08 | Six-package interpretation and three self-developed-package evidence | Obik | NOT VERIFIED |
+| LEG-09 | Package price, transport, accommodation, itinerary and guest insurance | Obik | NOT VERIFIED |
+| LEG-10 | Supplier identity, contracts, technical authority, cancellations and backup | Obik / Datok | NOT VERIFIED |
+| LEG-11 | Customer terms, invoice/payment, refunds, complaints and record retention | Obik | NOT VERIFIED |
+| LEG-12 | Medical contacts, emergency/evacuation, P3K and internal audit | Datok / Obik | NOT VERIFIED |
 
-## 4. Ujung Sumatra launch decision
+## 7. Launch stop conditions
 
-Until REG-01 through REG-03 are confirmed:
-- Do not publish a live bookable package as Ujung Sumatra's own regulated tour product.
-- Do not accept deposits into a personal or unverified account.
-- Do not issue an invoice implying a licence or seller-of-record status that has not been verified.
-- Supplier research, non-binding RFQs, itinerary design, cost modelling and market validation may continue, provided they are clearly labelled as research/pre-launch and do not misrepresent legal status.
+Until LEG-01 through LEG-06 are verified:
+- No public bookable CV package, customer deposit or invoice implying verified licensing status.
+- No collection into a personal or unverified bank account.
+- Non-binding supplier RFQs, itinerary design, HPP development, customer interviews and office readiness may continue with a clear pre-launch label.
 
-If a legally authorised partner is proposed as seller of record, obtain and review its business identity, applicable licence/KBLI, contract, invoice and payment flow, insurance and responsibility matrix. Do not use a partner's licence as a shortcut without a written and legally reviewed arrangement.
+Before first pilot, product, supplier, insurance, technical, financial and emergency gates must also PASS. A partner's licence is not a substitute for the CV's own licence or specialist operator approvals.
 
-## 5. Change control and verification
+## 8. Change control
 
-Any change to KBLI, entity, seller of record, payment recipient, package scope, activity type, office, crew or insurance invalidates the relevant prior approval until rechecked.
+Any change to CV identity, deed, partners, signatory, registered address, KBLI, seller of record, itinerary, activity, supplier, insurance or payment account reopens affected gates. Every gate requires evidence ID, source, date, expiry/review date, preparer and reviewer. Status values are PASS / FAIL / NOT VERIFIED; blank is never PASS.
 
-Before each release:
-1. Check source regulation and OSS status date.
-2. Attach actual evidence; screenshots without account context or verbal assurance are not enough.
-3. Have Obik prepare the evidence pack.
-4. Have an independent qualified adviser/authority confirm legal interpretation where uncertain.
-5. Record decision as PASS, FAIL or NOT VERIFIED. Never turn NOT VERIFIED into PASS.
-6. Re-run trip release gates after changes.
-
-**Source limitation:** this note summarises the published regulation and OSS classification pages. It does not verify Ujung Sumatra's NIB, entity, address, live OSS application, actual office facilities, insurance or current certificates.
+**Source limitation:** this note has not verified Ujung Sumatra's actual deed, SKT, NIB, NPWP, OSS account, office, insurance, supplier licences or facilities.
