@@ -6,11 +6,13 @@
 ## 1. Canonical source hierarchy
 
 1. brand/BRAND_SPEC.md — current repository authority, Locked Brand Specification V1.2.
-2. artwork/ARTWORK_REGISTER.md — authority for the four approved RAW V8 product scenes and handling rules.
-3. Actual V15 logo and RAW V8 binary archives — separate controlled source packages, not currently stored in this Git repository tree.
+2. artwork/ARTWORK_REGISTER.md — authority for the four approved RAW V8 product scenes and their object/handling rules.
+3. The actual V15 logo and RAW V8 binary archives — separate controlled source packages.
 4. Approved derivatives — allowed only in designated export folders and must identify source asset ID and version.
 
-Older V11/V12 brand playbooks and historical colour directions are archival references where they conflict with current V1.2. Do not use an older Sage/no-circle/colour treatment if it conflicts with the current V15 Primary Mountain Crown / Ocean Teal specification.
+The Library contains a V13 release archive, a V13 brand OS workbook, a five-no-circle-logo contact sheet, a paper-goods concept board, and a Private Journey three-subject poster proof dated 20 December 2026. The V13 readiness report explicitly says it was simulation-only, that the five no-circle SVGs were traced from PNG references (not original artist-authored paths), that Private Journey three-subject artwork was still awaiting owner approval, and that physical merch remained concept-only. The V13 contact sheet uses Sage/Beige, which conflicts with the current V1.2/V15 Ocean Teal master. Therefore V13 is **historical evidence/reference only**, not the current master source.
+
+Do not use older V11/V12/V13 Sage/no-circle assets as the canonical logo if they conflict with V1.2/V15. The current source specification takes precedence.
 
 ## 2. Locked identity values
 
@@ -31,6 +33,7 @@ Older V11/V12 brand playbooks and historical colour directions are archival refe
 - No logo emboss, print, embroidery or patch on clothing, including T-shirts, shirts, sarung, peci and jackets.
 - Do not force logos onto maps, boats, cups, bags or scenery.
 - Private Journey retains the approved Aceh attire, illustrative map and wooden-boat scene; do not alter its composition or objects.
+- The V13 Private Journey three-subject poster is useful reference evidence for the male + female traveller + local host concept, but the V13 report marks it "owner approval pending". It cannot be silently promoted to a V1.2 final master without matching the current artwork register and an explicit owner approval record.
 
 ## 4. Permitted derivative workflow
 
@@ -45,14 +48,15 @@ Older V11/V12 brand playbooks and historical colour directions are archival refe
 
 ## 5. Asset-custody limitation
 
-The GitHub repository currently contains the text brand specification and artwork register, but not the actual SVG/RAW V8 binary files. The register says those binaries are distributed separately. A historical QA addendum reports a ZIP integrity pass for a locked logo archive but also says certain 2048px exports were enlarged raster files with solid backgrounds, not transparent/vector masters.
+The V13 release ZIP exists in the Library (198,320,043 bytes), but it is a V13 release dated 20 December 2026, not evidence of the current V15 Ocean Teal master archive. Its companion report and contact sheets are accessible; the V15 SVG binary source and full current RAW V8 source package have not yet been identified in the current Git tree or the Library search performed in this audit.
 
 Therefore:
-- Full binary-level SHA-256 verification and direct inspection of the V15/RAW V8 archive cannot be claimed until the actual archive is mounted or supplied.
-- Do not infer a hash from the filename, register or historical report.
-- Do not use a raster enlargement when the production use requires true scalable vectors or transparency.
+- Full binary-level SHA-256 verification and direct inspection of the current V15/RAW V8 archive cannot yet be claimed.
+- Do not infer a hash from a filename, register, contact sheet or historical QA report.
+- Do not use a raster enlargement when production requires a true scalable vector or transparency.
 - Never create replacement artwork to fill a missing source file.
+- Keep the V13 ZIP intact as a historical archive; do not replace it or relabel it as V15.
 
 ## 6. Brand-lock regression
 
-Every operations/website/marketing code change must preserve brand/ and artwork/ paths. CI must fail if a pull request changes either directory unless the owner explicitly authorises a separate brand-version release and provides an approved change log. Normal business development may reference and use these assets but must not modify source directories.
+Every operations/website/marketing code change must preserve brand/ and artwork/ paths. CI fails if a pull request changes either directory unless the owner explicitly authorises a separate brand-version release and provides an approved change log. Normal business development may reference and use these assets but must not modify source directories.
