@@ -51,7 +51,7 @@ def test_v3_rfqs_are_separated_and_anti_double_counted():
     for token in ["pb-boat-001", "4h3m", "singkil", "dylan", "kita", "7d6n", "sabang", "datok", "quote validity"]:
         assert token in rfq
     hpp = read("04_FINANCE_HPP/HPP_AND_QUOTE_CONTROL_V3.md").lower()
-    for token in ["blank = unknown", "local guide", "skipper", "included/excluded", "counted once"]:
+    for token in ["blank = unknown", "local guide", "skipper", "included/excluded", "cost component once"]:
         assert token in hpp
 
 def test_v4_own_bpw_kbli_and_cv_notary_gates():
