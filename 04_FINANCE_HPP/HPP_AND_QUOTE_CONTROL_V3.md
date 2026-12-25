@@ -1,19 +1,21 @@
-# HPP and Quote Control V3
+# HPP and Quote Control V4 — Own BPW
 
 ## Rules
-- Blank = unknown; 0 = included / not applicable intentionally.
+- Blank = unknown; zero = included / not applicable intentionally.
 - Split fixed group costs and variable guest costs.
-- Public competitor price is a market benchmark, not our supplier cost.
+- Public competitor price is a market benchmark, not supplier cost.
 - Every input references Quote ID, date and validity.
-- Keep ferry, transfer, room, nights, meal count, boat, guide, tickets, insurance and tax itemised.
-- Boat charter must state whether fuel, skipper and crew are included. If included, do not add separately; if excluded, add once.
-- Local guide goes in destination Cost sheet; generic Crew & Wages is Obik, Datok, assistant guide, driver, cleaner and helper only.
-- Obik allocation entered once in Crew & Wages C4; Datok agreed per day OR per trip.
-- Each cost component is counted once. Never double count resort inclusions, local guide, boat skipper, transfer, or labour.
-- Keep a clear "included / excluded" note for every supplier cost so the same service is not costed from two sources.
+- Keep ferry, transfer, room, nights, meals, boat, guide, tickets, insurance and tax itemised.
+- Boat charter must state whether fuel, skipper and crew are included; if included do not add separately; if excluded add once.
+- Local guide belongs in destination Cost sheet; generic Crew & Wages covers Obik, Datok and project crew only.
+- Obik allocation entered once; Datok agreed per day OR per trip.
+- Count each cost component once. Never double count resort inclusions, local guide, skipper, transfer or labour.
+- Keep included/excluded notes for each supplier cost.
 
-## Agency economics
-If a BPW partner is seller of record, Ujung Sumatra income is its written commission/service fee less sales/service costs, CAC and overhead. Do not book gross package value as Ujung revenue when Ujung is intermediary.
+## Own-BPW economics
+The CV is intended to sell its own package after legal release. Build source-linked HPP and contribution after labour, guest insurance, contingency, payment fee, CAC, overhead and tax. Customer advances and supplier advances are separate ledger items.
+
+Revenue presentation (gross or net) needs accountant review under the applicable principal-versus-agent assessment. Do not use the old agency-commission-only model and do not book gross package receipts automatically without the accounting determination.
 
 ## Price floor
-Include direct HPP, contingency, CAC, payment fee, overhead and target contribution. A price floor is a decision threshold, not a live quote. The model must stay HOLD while mandatory cost inputs are blank.
+Include direct HPP, contingency, CAC, payment fee, overhead and target contribution. A price floor is a decision threshold, not a customer quote. Keep the product HOLD while mandatory inputs are blank or expired.
