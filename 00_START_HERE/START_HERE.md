@@ -16,12 +16,26 @@ Limits: max 3 active priorities; max 5 supplier contacts per batch; two deep-wor
 
 No customer deposit until seller of record, invoice/payment/refund responsibility, written supplier confirmations, sourced HPP, cancellation, insurance, technical operators and emergency controls pass.
 
-Folder ownership:
+## Folder Map
+The workbook tab **Folder Map** is the canonical directory guide. Use these exact folders:
+- 00_START_HERE — navigation and status.
+- 01_OWNER_CONTROL — Obik's command center, decisions and weekly review.
+- 02_SUPPLIER_RFQ — supplier requests and written replies, separated by destination.
+- 03_DESTINATION_SOP — approved routes, access, local rules and destination procedures.
+- 04_FINANCE_HPP — quotes, costs, payment reconciliation and trip P&L.
+- 05_PEOPLE_CREW — role descriptions, day rates, written agreements and competency records.
+- 06_SALES_CRM — customer inquiries, quotes, bookings, consent and refunds.
+- 07_LEGAL_SAFETY — OSS/KBLI, seller of record, insurance, emergency and release gates.
+- 08_TRIP_DELIVERY — manifest, rooming list, runsheet, actual expenses and incident logs.
+- 09_MARKETING — approved product pages, content and analytics.
+- 10_QA_RELEASE — tests, changes and approved release notes.
+- Existing brand/ and artwork/ remain locked and untouched.
+
+## Folder ownership
 - 00_START_HERE, 01_OWNER_CONTROL, 04_FINANCE_HPP, 06_SALES_CRM, 07_LEGAL_SAFETY, 09_MARKETING, 10_QA_RELEASE — Obik.
 - 02_SUPPLIER_RFQ — Obik, technical verification by Datok.
 - 03_DESTINATION_SOP — Datok technical / Obik commercial.
 - 05_PEOPLE_CREW — Obik; Datok advises technical roles.
 - 08_TRIP_DELIVERY — Datok field / Obik back office.
-- Existing brand/ and artwork/ remain locked and untouched.
 
 File naming: [DEST]-[TYPE]-[SUPPLIER]-[YYYYMMDD]-[VERSION].[ext].
