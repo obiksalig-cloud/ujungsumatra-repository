@@ -38,7 +38,6 @@ def test_labour_controls_are_not_legal_shortcuts():
     for token in ["4,197,134", "167,885", "199,864", "PKWTT", "Do not call a person a vendor"]:
         assert token.lower() in text.lower()
 
-
 def test_v3_folder_structure_and_owner_controls():
     start = read("00_START_HERE/START_HERE.md")
     owner = read("01_OWNER_CONTROL/OBIK_COMMAND_CENTER_V3.md")
@@ -54,3 +53,13 @@ def test_v3_rfqs_are_separated_and_anti_double_counted():
     hpp = read("04_FINANCE_HPP/HPP_AND_QUOTE_CONTROL_V3.md")
     for token in ["blank = unknown", "local guide", "skipper", "commission", "counted once"]:
         assert token.lower() in hpp.lower()
+
+def test_v4_kbli_compliance_gate_is_explicit():
+    text = read("07_LEGAL_SAFETY/KBLI_79121_COMPLIANCE_V4.md")
+    for token in ["medium-high risk", "more than five", "at least three self-developed", "seller of record", "Standard Certificate", "NOT VERIFIED"]:
+        assert token.lower() in text.lower()
+
+def test_v4_trip_release_blocks_unverified_legal_and_safety_items():
+    text = read("07_LEGAL_SAFETY/TRIP_RELEASE_GATE_V3.md")
+    for token in ["KBLI 2025", "live OSS", "seller of record", "do not accept deposits", "NOT VERIFIED", "insurance"]:
+        assert token.lower() in text.lower()
