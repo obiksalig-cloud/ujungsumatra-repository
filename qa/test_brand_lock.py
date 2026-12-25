@@ -75,6 +75,11 @@ def test_no_stale_object_mark_claims():
 def test_v4_usage_policy_is_read_only_and_does_not_change_identity():
     policy = read("01_OWNER_CONTROL/BRAND_ASSET_CUSTODY_V4.md").lower()
     assert "read-only" in policy
-    assert "no master svg/raw file may be changed" in policy or "never edit it in place" in policy
+    assert "never edit it in place" in policy
     assert "v15 primary mountain crown" in policy
     assert "raw v8" in policy
+
+def test_private_journey_three_subject_lock_is_preserved():
+    policy = read("01_OWNER_CONTROL/BRAND_ASSET_CUSTODY_V4.md").lower()
+    for token in ["one male traveller", "one female traveller", "one local host", "do not add/remove/reinterpret people"]:
+        assert token in policy
