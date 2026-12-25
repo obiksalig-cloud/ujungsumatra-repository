@@ -7,12 +7,12 @@
 
 1. brand/BRAND_SPEC.md — current repository authority, Locked Brand Specification V1.2.
 2. artwork/ARTWORK_REGISTER.md — authority for the four approved RAW V8 product scenes and their object/handling rules.
-3. The actual V15 logo and RAW V8 binary archives — separate controlled source packages.
+3. Actual V15 logo and RAW V8 binary archives — separate controlled source packages.
 4. Approved derivatives — allowed only in designated export folders and must identify source asset ID and version.
 
-The Library contains a V13 release archive, a V13 brand OS workbook, a five-no-circle-logo contact sheet, a paper-goods concept board, and a Private Journey three-subject poster proof dated 20 December 2026. The V13 readiness report explicitly says it was simulation-only, that the five no-circle SVGs were traced from PNG references (not original artist-authored paths), that Private Journey three-subject artwork was still awaiting owner approval, and that physical merch remained concept-only. The V13 contact sheet uses Sage/Beige, which conflicts with the current V1.2/V15 Ocean Teal master. Therefore V13 is **historical evidence/reference only**, not the current master source.
+The Library contains a V13 release archive, V13 brand OS workbook, five-no-circle-logo contact sheet, paper-goods concept board and Private Journey three-subject poster proof dated 20 December 2026. The V13 report recorded the three-subject scene as awaiting approval at that time, and physical merchandise as concept-only. Subsequent owner direction has locked the Private Journey subject configuration as **one male traveller, one female traveller and one local host**. That later owner lock supersedes the historical V13 pending note. Do not alter the three-subject composition.
 
-Do not use older V11/V12/V13 Sage/no-circle assets as the canonical logo if they conflict with V1.2/V15. The current source specification takes precedence.
+The V13 contact sheet uses Sage/Beige and is historical reference only where it conflicts with the current V1.2/V15 Ocean Teal master. The current source specification takes precedence over older V11/V12/V13 colour directions and no-circle secondary exports.
 
 ## 2. Locked identity values
 
@@ -32,8 +32,7 @@ Do not use older V11/V12/V13 Sage/no-circle assets as the canonical logo if they
 - Island Trip, Jungle Escape and Private Journey have no surfboard in the registered RAW V8 source. Do not invent a board or apply a board mark.
 - No logo emboss, print, embroidery or patch on clothing, including T-shirts, shirts, sarung, peci and jackets.
 - Do not force logos onto maps, boats, cups, bags or scenery.
-- Private Journey retains the approved Aceh attire, illustrative map and wooden-boat scene; do not alter its composition or objects.
-- The V13 Private Journey three-subject poster is useful reference evidence for the male + female traveller + local host concept, but the V13 report marks it "owner approval pending". It cannot be silently promoted to a V1.2 final master without matching the current artwork register and an explicit owner approval record.
+- Private Journey's subject lock is exactly one male traveller, one female traveller and one local host. Retain the approved Aceh attire, illustrative map and wooden-boat scene. These objects remain unbranded. Do not add/remove/reinterpret people or props.
 
 ## 4. Permitted derivative workflow
 
@@ -48,7 +47,7 @@ Do not use older V11/V12/V13 Sage/no-circle assets as the canonical logo if they
 
 ## 5. Asset-custody limitation
 
-The V13 release ZIP exists in the Library (198,320,043 bytes), but it is a V13 release dated 20 December 2026, not evidence of the current V15 Ocean Teal master archive. Its companion report and contact sheets are accessible; the V15 SVG binary source and full current RAW V8 source package have not yet been identified in the current Git tree or the Library search performed in this audit.
+The V13 release ZIP exists in the Library (198,320,043 bytes), but is a V13 release dated 20 December 2026, not evidence of the current V15 Ocean Teal master archive. Its companion report and proof sheets are accessible; the V15 SVG binary source and full current RAW V8 source package have not yet been identified in the current Git tree or Library search performed in this audit.
 
 Therefore:
 - Full binary-level SHA-256 verification and direct inspection of the current V15/RAW V8 archive cannot yet be claimed.
