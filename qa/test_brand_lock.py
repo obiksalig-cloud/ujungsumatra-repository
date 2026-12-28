@@ -1,4 +1,4 @@
-"""Documentation-only regression tests for the Ujung Sumatra V1.2 Git repository."""
+"""Documentation-only regression tests for the locked Ujung Sumatra V1.2 identity."""
 from pathlib import Path
 import re
 
@@ -11,6 +11,21 @@ def test_locked_brand_name_and_tagline():
     readme = read("README.md")
     assert "UJUNG SUMATRA" in readme
     assert "WEST SIDES COASTAL" in readme
+
+def test_current_master_logo_reference_and_palette():
+    spec = read("brand/BRAND_SPEC.md")
+    assert "LOCKED BRAND SPECIFICATION V1.2" in spec
+    assert "V15 Primary Mountain Crown, Ocean Teal" in spec
+    assert "UJUNG_SUMATRA_PRIMARY_MOUNTAIN_CROWN__OCEAN_TEAL__SAFE_LAYERED_V15.svg" in spec
+    expected = {
+        "Ocean Teal": "#0B5C63",
+        "Coastal Sage": "#7A8F79",
+        "Sand Beige": "#E9D9C2",
+        "Earth Brown": "#9B704B",
+        "Charcoal": "#2D2A26",
+    }
+    for role, colour in expected.items():
+        assert re.search(rf"(?mi)^\s*-\s*{re.escape(role)}:\s*{re.escape(colour)}\s*$", spec)
 
 def test_locked_trip_durations_and_routes():
     spec = read("brand/BRAND_SPEC.md")
@@ -41,10 +56,18 @@ def test_no_fabric_branding():
     assert "sarung" in spec and "peci" in spec
     assert "sarung" in artwork and "peci" in artwork
 
-def test_raw_v8_immutable_policy():
+def test_raw_v8_immutable_policy_and_source_inventory():
     artwork = read("artwork/ARTWORK_REGISTER.md")
-    assert "immutable" in artwork.lower()
-    assert "byte" in artwork.lower()
+    lower = artwork.lower()
+    assert "keep raw v8 masters immutable" in lower
+    assert "never overwrite or re-encode the source master" in lower
+    for source in [
+        "SURF_TRIP_RAW_V8_APPROVED.webp",
+        "ISLAND_TRIP_RAW_V8_APPROVED.webp",
+        "JUNGLE_ESCAPE_RAW_V8_APPROVED.webp",
+        "PRIVATE_JOURNEY_RAW_V8_APPROVED.webp",
+    ]:
+        assert source in artwork
 
 def test_no_legacy_brand_name_in_active_docs():
     for path in ("README.md", "brand/BRAND_SPEC.md", "artwork/ARTWORK_REGISTER.md",
@@ -56,3 +79,15 @@ def test_no_stale_object_mark_claims():
     assert "island trip" in artwork and "no surfboard" in artwork
     assert "private journey" in artwork and "no surfboard" in artwork
     assert "jungle escape" in artwork and "no surfboard" in artwork
+
+def test_v4_usage_policy_is_read_only_and_does_not_change_identity():
+    policy = read("01_OWNER_CONTROL/BRAND_ASSET_CUSTODY_V4.md").lower()
+    assert "read-only" in policy
+    assert "never edit it in place" in policy
+    assert "v15 primary mountain crown" in policy
+    assert "raw v8" in policy
+
+def test_private_journey_three_subject_lock_is_preserved():
+    policy = read("01_OWNER_CONTROL/BRAND_ASSET_CUSTODY_V4.md").lower()
+    for token in ["one male traveller", "one female traveller", "one local host", "do not add/remove/reinterpret people"]:
+        assert token in policy
