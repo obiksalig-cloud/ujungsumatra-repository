@@ -17,8 +17,15 @@ def test_current_master_logo_reference_and_palette():
     assert "LOCKED BRAND SPECIFICATION V1.2" in spec
     assert "V15 Primary Mountain Crown, Ocean Teal" in spec
     assert "UJUNG_SUMATRA_PRIMARY_MOUNTAIN_CROWN__OCEAN_TEAL__SAFE_LAYERED_V15.svg" in spec
-    for colour in ["#0B5C63", "#7A8F79", "#E9D9C2", "#9B704B", "#2D2A26"]:
-        assert colour in spec
+    expected = {
+        "Ocean Teal": "#0B5C63",
+        "Coastal Sage": "#7A8F79",
+        "Sand Beige": "#E9D9C2",
+        "Earth Brown": "#9B704B",
+        "Charcoal": "#2D2A26",
+    }
+    for role, colour in expected.items():
+        assert re.search(rf"(?mi)^\\s*-\\s*{re.escape(role)}:\\s*{re.escape(colour)}\\s*$", spec)
 
 def test_locked_trip_durations_and_routes():
     spec = read("brand/BRAND_SPEC.md")
@@ -52,7 +59,8 @@ def test_no_fabric_branding():
 def test_raw_v8_immutable_policy_and_source_inventory():
     artwork = read("artwork/ARTWORK_REGISTER.md")
     lower = artwork.lower()
-    assert "immutable" in lower and "byte" in lower
+    assert "keep raw v8 masters immutable" in lower
+    assert "byte-for-byte" in lower
     for source in [
         "SURF_TRIP_RAW_V8_APPROVED.webp",
         "ISLAND_TRIP_RAW_V8_APPROVED.webp",
@@ -64,7 +72,7 @@ def test_raw_v8_immutable_policy_and_source_inventory():
 def test_no_legacy_brand_name_in_active_docs():
     for path in ("README.md", "brand/BRAND_SPEC.md", "artwork/ARTWORK_REGISTER.md",
                  "operations/ROLLOUT_CHECKLIST.md", "qa/RELEASE_QA.md"):
-        assert not re.search(r"\bAceh\s+Bagus\b", read(path), re.I)
+        assert not re.search(r"\\bAceh\\s+Bagus\\b", read(path), re.I)
 
 def test_no_stale_object_mark_claims():
     artwork = read("artwork/ARTWORK_REGISTER.md").lower()
