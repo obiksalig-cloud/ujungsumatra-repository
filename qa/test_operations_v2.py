@@ -1,4 +1,5 @@
 from pathlib import Path
+import re
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -42,9 +43,11 @@ def test_v3_folder_structure_and_owner_controls():
     start = read("00_START_HERE/START_HERE.md").lower()
     owner = read("01_OWNER_CONTROL/OBIK_COMMAND_CENTER_V3.md").lower()
     for token in ["obik cockpit", "manual quote queue", "supplier quote log", "folder map"]:
-        assert token in start + owner
-    for token in ["3 active priorities", "5 supplier contacts", "one complex trip", "day 2", "day 5"]:
+        assert token in start
+    for token in ["3 active priorities", "5 supplier contacts", "one complex trip at a time"]:
         assert token in owner
+    assert re.search(r"\\bday 2\\b", owner)
+    assert re.search(r"\\bday 5\\b", owner)
 
 def test_v3_rfqs_are_separated_and_anti_double_counted():
     rfq = read("02_SUPPLIER_RFQ/QUOTATION_PLAYBOOK_V3.md").lower()
@@ -68,10 +71,12 @@ def test_v4_own_bpw_kbli_and_cv_notary_gates():
 
 def test_v4_product_catalogue_does_not_claim_compliance_already_passed():
     text = read("05_PEOPLE_CREW/PRODUCT_CATALOG_COMPLIANCE_V4.md").lower()
-    assert "more than five" in text
-    assert "at least six" in text
-    assert "proposal" in text
-    assert "not proof" in text
+    required_disclaimer = (
+        "do not claim the count is compliant until the written interpretation "
+        "and complete package evidence exist."
+    )
+    assert required_disclaimer in text
+    assert "proposal / owner and regulator validation required" in text
 
 def test_v4_automation_requires_human_control_and_fallback():
     text = read("01_OWNER_CONTROL/WORKFLOW_CALIBRATION_V4.md").lower()
