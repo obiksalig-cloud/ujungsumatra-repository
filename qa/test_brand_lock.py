@@ -60,7 +60,7 @@ def test_raw_v8_immutable_policy_and_source_inventory():
     artwork = read("artwork/ARTWORK_REGISTER.md")
     lower = artwork.lower()
     assert "keep raw v8 masters immutable" in lower
-    assert "byte-for-byte" in lower
+    assert "never overwrite or re-encode the source master" in lower
     for source in [
         "SURF_TRIP_RAW_V8_APPROVED.webp",
         "ISLAND_TRIP_RAW_V8_APPROVED.webp",
