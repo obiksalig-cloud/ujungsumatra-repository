@@ -1,0 +1,517 @@
+[
+  {
+    "path": "01_BRAND_MASTER/LOGO_PNG/UJUNG_SUMATRA_PRIMARY_CHARCOAL_1600.png",
+    "bytes": 261599,
+    "sha256": "4366cfa69aa318492a0302c6e1398bc037bcc62df337e5318f8325d17015ab20"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_PNG/UJUNG_SUMATRA_PRIMARY_COASTAL_BEIGE_1600.png",
+    "bytes": 262622,
+    "sha256": "f7a48da847a88c2d3b7f9f15ac8910b68750009b7dd85ef9c65297fbfb3d0a1b"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_PNG/UJUNG_SUMATRA_PRIMARY_COASTAL_SAGE_1600.png",
+    "bytes": 263533,
+    "sha256": "f6c16a628f8de8ff897edd0cffc763599da2b28812f99a980efcdfaaa6885db1"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_PNG/UJUNG_SUMATRA_PRIMARY_MOUNTAIN_CROWN_OCEAN_TEAL_1600.png",
+    "bytes": 262328,
+    "sha256": "aa8dd309a8011392510015999634ccffd8d9ec03faa66c420cba9da273cc13fc"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_PNG/UJUNG_SUMATRA_PRIMARY_MOUNTAIN_CROWN_OCEAN_TEAL_CROPPED.png",
+    "bytes": 247266,
+    "sha256": "302faf0ebb204175d3804afdb9b2d89ec24da53899a8584015eb64a581e8345e"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_PNG/UJUNG_SUMATRA_PRIMARY_OCEAN_TEAL_1600.png",
+    "bytes": 262328,
+    "sha256": "aa8dd309a8011392510015999634ccffd8d9ec03faa66c420cba9da273cc13fc"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/UJUNG_SUMATRA_PRIMARY_MOUNTAIN_CROWN__CHARCOAL__SAFE_LAYERED_V15.svg",
+    "bytes": 73705,
+    "sha256": "e545c9873c203fa552992e118fecf11a353880db1d235a493a6a97b0be4d951a"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/UJUNG_SUMATRA_PRIMARY_MOUNTAIN_CROWN__COASTAL_BEIGE__SAFE_LAYERED_V15.svg",
+    "bytes": 73705,
+    "sha256": "62176c686fc5ee7ff6ba8c6dc38bb2bd7c8c35b6f03def2e5fb42126c8dc7026"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/UJUNG_SUMATRA_PRIMARY_MOUNTAIN_CROWN__COASTAL_SAGE__SAFE_LAYERED_V15.svg",
+    "bytes": 73705,
+    "sha256": "096b17e49025883f05b314d64985ac29ce0bb22d7f4add52d98d6de63e22eb4a"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/UJUNG_SUMATRA_PRIMARY_MOUNTAIN_CROWN__OCEAN_TEAL__SAFE_LAYERED_V15.svg",
+    "bytes": 73705,
+    "sha256": "35dc17c765568bc69f4289983f0a270943057d15d9fbb0921eade604d1a378c0"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_01_MOUNTAIN_CROWN_WORDMARK__CHARCOAL__SAFE_LAYERED_V15.svg",
+    "bytes": 99581,
+    "sha256": "ed1d6a9a7a2986eb1cb35a3c849bcf63d8f4746b21d232e8b1dc7b3fb209cc29"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_01_MOUNTAIN_CROWN_WORDMARK__COASTAL_BEIGE__SAFE_LAYERED_V15.svg",
+    "bytes": 99581,
+    "sha256": "d52c7eedd5f2f95b5a1855e70faa3fa665b5382648c137050df48669bb48fdc5"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_01_MOUNTAIN_CROWN_WORDMARK__COASTAL_SAGE__SAFE_LAYERED_V15.svg",
+    "bytes": 99581,
+    "sha256": "469cf3c7c9e5fc2a249e4af7f25a80ec0170cf0a2e82e84aaab236b786480ab1"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_01_MOUNTAIN_CROWN_WORDMARK__OCEAN_TEAL__SAFE_LAYERED_V15.svg",
+    "bytes": 99581,
+    "sha256": "cc98c8abbd4fc1c8564943c0b13fe90d6c174f88eed143b2928336fad03f185d"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_02_MOUNTAIN_BELOW_WORDMARK__CHARCOAL__SAFE_LAYERED_V15.svg",
+    "bytes": 66517,
+    "sha256": "dceb53cbe0232ec030b09145b6367991062e5ec5da5e80cc32f6df29edb80c7e"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_02_MOUNTAIN_BELOW_WORDMARK__COASTAL_BEIGE__SAFE_LAYERED_V15.svg",
+    "bytes": 66517,
+    "sha256": "5160ca62f32c279a21c88bc9d5db45c1038f2145468a46228d9dd86a85842cb6"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_02_MOUNTAIN_BELOW_WORDMARK__COASTAL_SAGE__SAFE_LAYERED_V15.svg",
+    "bytes": 66517,
+    "sha256": "aad00cf7a6ff62c3aa4bff6f2a79f85a398b6c47cfde117a0b6302c5bcbd6dbb"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_02_MOUNTAIN_BELOW_WORDMARK__OCEAN_TEAL__SAFE_LAYERED_V15.svg",
+    "bytes": 66517,
+    "sha256": "9cce2d1085c60dde8dae5e901ca6a34326273d322439dd523996e07970abffbc"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_03_ROUND_MOUNTAIN_WAVE_LOCKUP__CHARCOAL__SAFE_LAYERED_V15.svg",
+    "bytes": 49258,
+    "sha256": "e5bba12608697ff970c833eac7b431510942c6eebfe4dbcdf43e6c363d77bdee"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_03_ROUND_MOUNTAIN_WAVE_LOCKUP__COASTAL_BEIGE__SAFE_LAYERED_V15.svg",
+    "bytes": 49258,
+    "sha256": "94cc34cf99d3a63033e5f016972561d44a94c2045287b0978d149e7baf1ac62b"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_03_ROUND_MOUNTAIN_WAVE_LOCKUP__COASTAL_SAGE__SAFE_LAYERED_V15.svg",
+    "bytes": 49258,
+    "sha256": "6706b22a4ccd685aff7620ac0c8d5e7840f351bb25b415efd073cba345fb9157"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_03_ROUND_MOUNTAIN_WAVE_LOCKUP__OCEAN_TEAL__SAFE_LAYERED_V15.svg",
+    "bytes": 49258,
+    "sha256": "1e14e2210f2d78da77051997efca512feae40643079e3760107e8c8bd8d3b267"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_04_SUN_WAVE_LOCKUP__CHARCOAL__SAFE_LAYERED_V15.svg",
+    "bytes": 54760,
+    "sha256": "7b42c49afcf6cad9ddbab1fbec8f80aa37619a6866f5d3f5423214fdd66315a1"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_04_SUN_WAVE_LOCKUP__COASTAL_BEIGE__SAFE_LAYERED_V15.svg",
+    "bytes": 54760,
+    "sha256": "0c3e8499abffa8ba0383ab361cd60601671e45425218707d9b7b79bc3bec0804"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_04_SUN_WAVE_LOCKUP__COASTAL_SAGE__SAFE_LAYERED_V15.svg",
+    "bytes": 54760,
+    "sha256": "f8933190d1fc63c2c546804f3131f578aade85ae74d1bf4b46d3cb8ac43336ac"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_04_SUN_WAVE_LOCKUP__OCEAN_TEAL__SAFE_LAYERED_V15.svg",
+    "bytes": 54760,
+    "sha256": "278b1791339a54022f25759b5bf670e5d628dbdb95a579ff42342f27f08ad47c"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_05_TROPICAL_ARCH_LOCKUP__CHARCOAL__SAFE_LAYERED_V15.svg",
+    "bytes": 67453,
+    "sha256": "5a2914c7c3779033e11752249b606c6e266ec23e375d06a41fc6ee67d2e768b5"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_05_TROPICAL_ARCH_LOCKUP__COASTAL_BEIGE__SAFE_LAYERED_V15.svg",
+    "bytes": 67453,
+    "sha256": "4ec9820b7fb512b833eb46b5b00efacca85a82002593d6656c5d54faa6dc4a64"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_05_TROPICAL_ARCH_LOCKUP__COASTAL_SAGE__SAFE_LAYERED_V15.svg",
+    "bytes": 67443,
+    "sha256": "952e3635ee058491a90be6eef4f1144cef9dc190bba4cb916d6b2fb44452d56d"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/US_05_TROPICAL_ARCH_LOCKUP__OCEAN_TEAL__SAFE_LAYERED_V15.svg",
+    "bytes": 67453,
+    "sha256": "34956ac2f6238f45da98efb43d8b2d466e344025565efe02970ffcd94321ce5a"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/V15_CONTOUR_INDEX.json",
+    "bytes": 9682,
+    "sha256": "e98a900a528901b39b022a2f1f759be0c21342b1ffc467bf39e647e3102ba2c9"
+  },
+  {
+    "path": "01_BRAND_MASTER/LOGO_SVG_V15/V15_QA_REPORT.txt",
+    "bytes": 3565,
+    "sha256": "57f6b83b431e8645dbdf714e5e27cbc9535a1d0e97c071c880eec3f8d69bc013"
+  },
+  {
+    "path": "01_BRAND_MASTER/REFERENCE/UJUNG_SUMATRA_BRAND_BOARD_SOURCE.webp",
+    "bytes": 281270,
+    "sha256": "a51a70a28cc9c73e4bd0619c221f4e5375e6f45c024c9d287f75c8c60c580ba6"
+  },
+  {
+    "path": "01_BRAND_MASTER/UJUNG_SUMATRA_V15_SAFE_GROUPED_SVG_PACK.zip",
+    "bytes": 538772,
+    "sha256": "8a4b7793333919a70e44e13269a16cc270d0424c831feafa325d17d7e8764aa8"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/JPG_1080x1350/UJUNG_SUMATRA_ISLAND_TRIP_1080x1350.jpg",
+    "bytes": 590032,
+    "sha256": "a998c59309f1494671bed3315fbac39e8d25957a9045be4d7ada61a26bb8abd4"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/JPG_1080x1350/UJUNG_SUMATRA_JUNGLE_ESCAPE_1080x1350.jpg",
+    "bytes": 620147,
+    "sha256": "9f0dab034dafe797f0445b8ea64bc895ee6754da128683357c054a9fb63f5df8"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/JPG_1080x1350/UJUNG_SUMATRA_PRIVATE_JOURNEY_1080x1350.jpg",
+    "bytes": 769763,
+    "sha256": "ace09dc71b38b2c547609e70d304dc736686b629517482637855b53cd12098a2"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/JPG_1080x1350/UJUNG_SUMATRA_SURF_TRIP_1080x1350.jpg",
+    "bytes": 569054,
+    "sha256": "c4377dfea3497f931ee4238ff7a33770ead32f16bdb593659a13812f708d9c86"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/PNG_1080x1350/UJUNG_SUMATRA_ISLAND_TRIP_1080x1350.png",
+    "bytes": 1525190,
+    "sha256": "bc8bd805e48246641c2aa905b7b6ffc364143d65003db532b9ddec33809f4606"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/PNG_1080x1350/UJUNG_SUMATRA_JUNGLE_ESCAPE_1080x1350.png",
+    "bytes": 1642151,
+    "sha256": "7c93efa743e3c53084d111a62971b79b4e0ea7b81e631f4deb07cadb0a34670d"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/PNG_1080x1350/UJUNG_SUMATRA_PRIVATE_JOURNEY_1080x1350.png",
+    "bytes": 1782792,
+    "sha256": "8b9af684348d3d3ae32d8214c73f82f6753ef1ae91851103bbfabf9f2b7418cf"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/PNG_1080x1350/UJUNG_SUMATRA_SURF_TRIP_1080x1350.png",
+    "bytes": 1506421,
+    "sha256": "0d20fd886aee7242d682161f2f39732f9443c321bf3ed648c34a8cecfffe876c"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/SVG/UJUNG_SUMATRA_ISLAND_TRIP_VECTOR_LAYOUT.svg",
+    "bytes": 3614003,
+    "sha256": "df392ee11dce514d5f85cfc0eb952d1834c0457b71f5a472f6ed3f39a76a5efd"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/SVG/UJUNG_SUMATRA_JUNGLE_ESCAPE_VECTOR_LAYOUT.svg",
+    "bytes": 3952594,
+    "sha256": "ade0156658864b9dae0f82d7fb1d002c32a661162fd94415e51906bf1f705d9d"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/SVG/UJUNG_SUMATRA_PRIVATE_JOURNEY_VECTOR_LAYOUT.svg",
+    "bytes": 4468643,
+    "sha256": "1707c0f188f11e099093301bde5a2281036d112565842b4fcbe12b82081702fe"
+  },
+  {
+    "path": "02_ARTWORK/POSTERS/SVG/UJUNG_SUMATRA_SURF_TRIP_VECTOR_LAYOUT.svg",
+    "bytes": 3481295,
+    "sha256": "59b099aefca1caa2adec124c7106119551f308e8defb7ba1f3f8fd56ccbc5e26"
+  },
+  {
+    "path": "02_ARTWORK/PRINT_A4_300DPI/JPG/UJUNG_SUMATRA_ISLAND_TRIP_A4_300DPI.jpg",
+    "bytes": 1939871,
+    "sha256": "204e09c1868abeb115d28915ad1fade022f6acc2a358aa55451f4bba0d62a8ba"
+  },
+  {
+    "path": "02_ARTWORK/PRINT_A4_300DPI/JPG/UJUNG_SUMATRA_JUNGLE_ESCAPE_A4_300DPI.jpg",
+    "bytes": 2025273,
+    "sha256": "0a94ff63d823653ac8c618882a5889fff77ffc983c99ac82ae45ec7f67bc6ad6"
+  },
+  {
+    "path": "02_ARTWORK/PRINT_A4_300DPI/JPG/UJUNG_SUMATRA_PRIVATE_JOURNEY_A4_300DPI.jpg",
+    "bytes": 916729,
+    "sha256": "b9b95d5ba4d77285b85b60d266c029a2e1b30f43154b8bc0341e156034cb91df"
+  },
+  {
+    "path": "02_ARTWORK/PRINT_A4_300DPI/JPG/UJUNG_SUMATRA_SURF_TRIP_A4_300DPI.jpg",
+    "bytes": 1875371,
+    "sha256": "7e0cd465ceb54802c39a277d0d9043bbe5f5e9c3f80d628959638294376fc89d"
+  },
+  {
+    "path": "02_ARTWORK/PRINT_A4_300DPI/PNG/UJUNG_SUMATRA_ISLAND_TRIP_A4_300DPI.png",
+    "bytes": 5464420,
+    "sha256": "96572c896105fce44ded3c686397ee00a13e9901de3f1b328dc04a6dc0c612f2"
+  },
+  {
+    "path": "02_ARTWORK/PRINT_A4_300DPI/PNG/UJUNG_SUMATRA_JUNGLE_ESCAPE_A4_300DPI.png",
+    "bytes": 5917140,
+    "sha256": "85ecee286b112fb1480f661b7c726cedad9ac3f9803a2c589ff7da26e3c91565"
+  },
+  {
+    "path": "02_ARTWORK/PRINT_A4_300DPI/PNG/UJUNG_SUMATRA_PRIVATE_JOURNEY_A4_300DPI.png",
+    "bytes": 1838214,
+    "sha256": "19e05e31dcb9a5ccf31db537fda40d1aa0aa27d1272646fe940004e22102a113"
+  },
+  {
+    "path": "02_ARTWORK/PRINT_A4_300DPI/PNG/UJUNG_SUMATRA_SURF_TRIP_A4_300DPI.png",
+    "bytes": 5333032,
+    "sha256": "fe94408c2a551f0ffa52eab6a94bb54cdec02aae471afce8fd0ba9e068a9946b"
+  },
+  {
+    "path": "02_ARTWORK/RAW_EXPORT_JPG/ISLAND_TRIP_RAW_V8.jpg",
+    "bytes": 849002,
+    "sha256": "2d7fb13c0cbd4ceaca4999d3befb4006f616d44cba4a9c7fe6de0a46c054bad4"
+  },
+  {
+    "path": "02_ARTWORK/RAW_EXPORT_JPG/JUNGLE_ESCAPE_RAW_V8.jpg",
+    "bytes": 893318,
+    "sha256": "59f412e2db282b61b31dc865e0a171d11ff6fea9f9dc98d3fd3fcbdf7a6be2dc"
+  },
+  {
+    "path": "02_ARTWORK/RAW_EXPORT_JPG/PRIVATE_JOURNEY_RAW_V8.jpg",
+    "bytes": 1124036,
+    "sha256": "c4a70cadfa924e1445e95023119a4c4f298c59c9c0ef1f35b4feff329c1b0dbd"
+  },
+  {
+    "path": "02_ARTWORK/RAW_EXPORT_JPG/SURF_TRIP_RAW_V8.jpg",
+    "bytes": 812051,
+    "sha256": "d89df38226cfee796bde12210324ea9d2ac1fce60359e2922df7f8ba693b38cb"
+  },
+  {
+    "path": "02_ARTWORK/RAW_EXPORT_PNG/ISLAND_TRIP_RAW_V8.png",
+    "bytes": 2654061,
+    "sha256": "dc1ab94bf2ac8d4a67beea8bbf077bbde58555cb90c80d9004a58485fa58fa32"
+  },
+  {
+    "path": "02_ARTWORK/RAW_EXPORT_PNG/JUNGLE_ESCAPE_RAW_V8.png",
+    "bytes": 2907979,
+    "sha256": "120a5e242654c58b42e6bf3a5fc0bbad4a322c13c936f74a686409f15beb7e9f"
+  },
+  {
+    "path": "02_ARTWORK/RAW_EXPORT_PNG/PRIVATE_JOURNEY_RAW_V8.png",
+    "bytes": 3295026,
+    "sha256": "7dba2d67004ee40036461f3de88ccec4d22de4294a758319852a4996b6d03c34"
+  },
+  {
+    "path": "02_ARTWORK/RAW_EXPORT_PNG/SURF_TRIP_RAW_V8.png",
+    "bytes": 2553379,
+    "sha256": "16e164ed3db27283f9f81dbf342db2312ceb9d0e7e6791000d6719ee665a76f5"
+  },
+  {
+    "path": "02_ARTWORK/RAW_MASTER_WEBP/ISLAND_TRIP_RAW_V8_APPROVED.webp",
+    "bytes": 189648,
+    "sha256": "e3b823528328b473a644c4fed5944896b117e07eef5929d282b50a001b2edfc7"
+  },
+  {
+    "path": "02_ARTWORK/RAW_MASTER_WEBP/JUNGLE_ESCAPE_RAW_V8_APPROVED.webp",
+    "bytes": 221524,
+    "sha256": "c0a43cf0e0bf797033ed36223f88ecb7d8683949c146fb0732e93ac0feb61f48"
+  },
+  {
+    "path": "02_ARTWORK/RAW_MASTER_WEBP/PRIVATE_JOURNEY_RAW_V8_APPROVED.webp",
+    "bytes": 311294,
+    "sha256": "28addc214d412807114c95f4691bb20f028d3e25614bce913c6a786e088d39bf"
+  },
+  {
+    "path": "02_ARTWORK/RAW_MASTER_WEBP/SURF_TRIP_RAW_V8_APPROVED.webp",
+    "bytes": 182702,
+    "sha256": "7b877c37c25e4925428c4a40bb0604fc9f7197e2b9ac38414d6b17e61b1bd476"
+  },
+  {
+    "path": "02_ARTWORK/RAW_OBJECT_MARKS/SURF_TRIP_RAW_V8_BOARD_EMBLEM_DERIVATIVE.jpg",
+    "bytes": 812760,
+    "sha256": "28ce2f12b665b2154c92b8f751ccaee7ce9faa06ea7af087084d2f9abaa9d746"
+  },
+  {
+    "path": "02_ARTWORK/RAW_OBJECT_MARKS/SURF_TRIP_RAW_V8_BOARD_EMBLEM_DERIVATIVE.png",
+    "bytes": 2554514,
+    "sha256": "c6c07020de67b37d618f43f1f1977cee4b4fcbd71d2b86278fb15fc8eb122b52"
+  },
+  {
+    "path": "02_ARTWORK/SVG_SOURCE_TIDAL_TILE.svg",
+    "bytes": 627,
+    "sha256": "1b2dd3fa5ba057818a458e288476dcf73a1affe9de67f7bb90be47e9f0d477d5"
+  },
+  {
+    "path": "03_SOCIAL/CAPTION_KIT/UJUNG_SUMATRA_IG_THREADS_COMMUNICATION_KIT.md",
+    "bytes": 6763,
+    "sha256": "f66866fd0fc991ab753e9fab893ea24421d73b14d3a25ea0580460a9ab170eb9"
+  },
+  {
+    "path": "03_SOCIAL/GRID_PREVIEW/UJUNG_SUMATRA_9_GRID_PREVIEW.jpg",
+    "bytes": 259197,
+    "sha256": "5bff016a9f422626d247c62f9a96689b53a2402d9fd2ead7633ab91253955a1f"
+  },
+  {
+    "path": "03_SOCIAL/PROFILE/UJUNG_SUMATRA_PROFILE_AVATAR_1080.jpg",
+    "bytes": 200290,
+    "sha256": "27470ea32a7367a0dfc6878e4ab69d5767f41e13bf08290e74261ff8f4d9bda0"
+  },
+  {
+    "path": "04_GUIDELINES/RAW_V8_APPROVAL_SUPPLEMENT_V1_1.md",
+    "bytes": 1183,
+    "sha256": "fe10b8e4760ccdf5106e5937e1fd93e5c127959b1e3a44a2765ea15077e329cf"
+  },
+  {
+    "path": "04_GUIDELINES/UJUNG_SUMATRA_BRAND_ROLLOUT_PLAYBOOK.pdf",
+    "bytes": 1137913,
+    "sha256": "39456e06cb8d2b6e212c98ee5f216cc1c9e2c93a5f3b3bae9a0b1f83f9c8f9ba"
+  },
+  {
+    "path": "04_GUIDELINES/UJUNG_SUMATRA_FINAL_BRAND_SPEC.md",
+    "bytes": 4153,
+    "sha256": "04b5e833e685e489bfa5653b118727615940e5f0277f96f4538749a735831a27"
+  },
+  {
+    "path": "05_OPERATION/30_DAY_CONTENT_CALENDAR.csv",
+    "bytes": 8821,
+    "sha256": "4d3de80de4625a25f3d3fa8e68bc6fe76c15a70072e5a08a221b6b919e89881a"
+  },
+  {
+    "path": "05_OPERATION/REBRAND_ROLLOUT_CHECKLIST.md",
+    "bytes": 1003,
+    "sha256": "a329dd0d00c3c065ddc9d4b3a5b063a79a21f53d9edd6d1863235feb56583570"
+  },
+  {
+    "path": "05_OPERATION/UJUNG_SUMATRA_BRAND_OPERATIONS_RUNBOOK.md",
+    "bytes": 3597,
+    "sha256": "db47f249d5dc9b21384e1bcab3f182a0470df7cf9654d997e17f8e55a193efc8"
+  },
+  {
+    "path": "06_ANALYTICS/UJUNG_SUMATRA_IG_THREADS_ANALYTICS_TRACKER.xlsx",
+    "bytes": 76690,
+    "sha256": "d0ef55111a7f22eeed72397f4eb2471c1e070f512be25f40bc3dc39ccbe05173"
+  },
+  {
+    "path": "07_QA_TESTS/QA_ADDENDUM_V1_1.md",
+    "bytes": 1373,
+    "sha256": "a145286824066e8185c2aee07ae02e542f299e678a2c47a0184487ecf53df55d"
+  },
+  {
+    "path": "07_QA_TESTS/QA_ADDENDUM_V1_2.md",
+    "bytes": 1233,
+    "sha256": "91f331a320a525613761f77b164bfef79ef7ee36f46ef60f27d82ae1987903ca"
+  },
+  {
+    "path": "07_QA_TESTS/QA_REPORT_V1.md",
+    "bytes": 355,
+    "sha256": "40eb30ffdc378fac9166116d26c78302799f34a785832f3770773acc7cf3f185"
+  },
+  {
+    "path": "07_QA_TESTS/run_release_tests.py",
+    "bytes": 11822,
+    "sha256": "1b75b9cb80f8603f9227ef631256c677db4ae9d190f639b2274d37228ab7a83b"
+  },
+  {
+    "path": "08_PREVIEWS/SURF_TRIP_BOARD_EMBLEM_DETAIL_V1_1.jpg",
+    "bytes": 69606,
+    "sha256": "ce4cc5a5fadc6c6bb576b118c370014a960416f100dee3362d5b0772e7aa301c"
+  },
+  {
+    "path": "08_PREVIEWS/UJUNG_SUMATRA_APPROVED_BRAND_BOARD_SOURCE.webp",
+    "bytes": 281270,
+    "sha256": "a51a70a28cc9c73e4bd0619c221f4e5375e6f45c024c9d287f75c8c60c580ba6"
+  },
+  {
+    "path": "08_PREVIEWS/UJUNG_SUMATRA_FOUR_POSTERS_OVERVIEW_V1_1.jpg",
+    "bytes": 671373,
+    "sha256": "0119d6753a0f6e3b90eb0eff493247507b15809c44663d5d1d35042c98764e99"
+  },
+  {
+    "path": "08_PREVIEWS/UJUNG_SUMATRA_FOUR_POSTERS_OVERVIEW_V1_2.jpg",
+    "bytes": 671373,
+    "sha256": "0119d6753a0f6e3b90eb0eff493247507b15809c44663d5d1d35042c98764e99"
+  },
+  {
+    "path": "08_PREVIEWS/UJUNG_SUMATRA_PLAYBOOK_CONTACT_SHEET.jpg",
+    "bytes": 110878,
+    "sha256": "5ebef6f477f73fcf24d062188fc4b0c6f8a6afb7d9dc09917c1d853620f0bbea"
+  },
+  {
+    "path": "08_PREVIEWS/UJUNG_SUMATRA_PLAYBOOK_CONTACT_SHEET_V1_2.jpg",
+    "bytes": 222951,
+    "sha256": "d8bfc83dc37b133010130cbaf49292c9eb10df4aa7d93b1938c32d3c1a92e3ad"
+  },
+  {
+    "path": "09_SOURCE/ARCHIVE_PRE_V1_1/ANALYTICS_TRACKER_PRE_V1_1.xlsx",
+    "bytes": 76576,
+    "sha256": "498cdb2e9b8d55103a663f652ecf9f5fddabaaf88014d2be11e43936919779fb"
+  },
+  {
+    "path": "09_SOURCE/ARCHIVE_PRE_V1_1/ANALYTICS_TRACKER_V1_1.xlsx",
+    "bytes": 76669,
+    "sha256": "9d47a68be7cf7f81b5e98298af4f3c39293213fdd5adc33c6a912568b81fc9dd"
+  },
+  {
+    "path": "09_SOURCE/ARCHIVE_PRE_V1_1/ANALYTICS_TRACKER_V1_2_COPY.xlsx",
+    "bytes": 76690,
+    "sha256": "d0ef55111a7f22eeed72397f4eb2471c1e070f512be25f40bc3dc39ccbe05173"
+  },
+  {
+    "path": "09_SOURCE/ARCHIVE_PRE_V1_1/ASSET_MANIFEST_V1.json",
+    "bytes": 15886,
+    "sha256": "ba5f39922f87c4438fad831e9b2900faa0cb05d0260c271c9c458a89810972c0"
+  },
+  {
+    "path": "09_SOURCE/ARCHIVE_PRE_V1_1/PLAYBOOK_PRE_V1_1.pdf",
+    "bytes": 1040500,
+    "sha256": "6cbb4e4c375dbe05fe92c3171b35e03f0611eb861df2004c8efd699fdea68bf3"
+  },
+  {
+    "path": "09_SOURCE/ARCHIVE_PRE_V1_1/PLAYBOOK_V1_1.pdf",
+    "bytes": 1137737,
+    "sha256": "ea805e29a6f2c59b8cf1749197323603e2ef0dda281b9d010e78095f5dbeb5d6"
+  },
+  {
+    "path": "09_SOURCE/ARCHIVE_PRE_V1_1/PLAYBOOK_V1_2_COPY.pdf",
+    "bytes": 1137913,
+    "sha256": "39456e06cb8d2b6e212c98ee5f216cc1c9e2c93a5f3b3bae9a0b1f83f9c8f9ba"
+  },
+  {
+    "path": "09_SOURCE/ARCHIVE_PRE_V1_1/POSTER_OVERVIEW_PRE_V1_1.jpg",
+    "bytes": 604362,
+    "sha256": "c8d4e697edd5ad0d3a624766d8b939d36ebeece6b6d323caaa3e2d836add2c1e"
+  },
+  {
+    "path": "09_SOURCE/GITHUB_CONNECTION_STATUS.md",
+    "bytes": 1588,
+    "sha256": "adcaa7085accff88015d0f823493f805d058c08ef28c6f25b29671b46e8bc566"
+  },
+  {
+    "path": "09_SOURCE/RELEASE_NOTES_V1_1.md",
+    "bytes": 951,
+    "sha256": "7fe24db4a02ed5ab37a73d8ae163dfa81fbab85200a4a23eb3442787b2aea6df"
+  },
+  {
+    "path": "09_SOURCE/RELEASE_NOTES_V1_2.md",
+    "bytes": 1028,
+    "sha256": "76c6a877269a1da09ff4c2629d1c05d77d2ef47804c8888cfe344a9d68ad0ea2"
+  },
+  {
+    "path": "README_FINAL_V1.md",
+    "bytes": 88,
+    "sha256": "9e510df5848d9f0cf466403f03dc824de7a1cfaa3d82055b7e2cfe72a2808b76"
+  },
+  {
+    "path": "README_FINAL_V1_1.md",
+    "bytes": 88,
+    "sha256": "9e510df5848d9f0cf466403f03dc824de7a1cfaa3d82055b7e2cfe72a2808b76"
+  },
+  {
+    "path": "README_FINAL_V1_2.md",
+    "bytes": 2525,
+    "sha256": "4ca581fda77ab5a83db5d5de1064fe505815c9fd926f33cc02dbb8ee88132729"
+  }
+]
