@@ -46,8 +46,8 @@ def test_v3_folder_structure_and_owner_controls():
         assert token in start
     for token in ["3 active priorities", "5 supplier contacts", "one complex trip at a time"]:
         assert token in owner
-    assert re.search(r"\\bday 2\\b", owner)
-    assert re.search(r"\\bday 5\\b", owner)
+    assert re.search(r"\bday 2\b", owner)
+    assert re.search(r"\bday 5\b", owner)
 
 def test_v3_rfqs_are_separated_and_anti_double_counted():
     rfq = read("02_SUPPLIER_RFQ/QUOTATION_PLAYBOOK_V3.md").lower()
