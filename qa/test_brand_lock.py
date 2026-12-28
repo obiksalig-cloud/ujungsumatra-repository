@@ -25,7 +25,7 @@ def test_current_master_logo_reference_and_palette():
         "Charcoal": "#2D2A26",
     }
     for role, colour in expected.items():
-        assert re.search(rf"(?mi)^\\s*-\\s*{re.escape(role)}:\\s*{re.escape(colour)}\\s*$", spec)
+        assert re.search(rf"(?mi)^\s*-\s*{re.escape(role)}:\s*{re.escape(colour)}\s*$", spec)
 
 def test_locked_trip_durations_and_routes():
     spec = read("brand/BRAND_SPEC.md")
@@ -72,7 +72,7 @@ def test_raw_v8_immutable_policy_and_source_inventory():
 def test_no_legacy_brand_name_in_active_docs():
     for path in ("README.md", "brand/BRAND_SPEC.md", "artwork/ARTWORK_REGISTER.md",
                  "operations/ROLLOUT_CHECKLIST.md", "qa/RELEASE_QA.md"):
-        assert not re.search(r"\\bAceh\\s+Bagus\\b", read(path), re.I)
+        assert not re.search(r"\bAceh\s+Bagus\b", read(path), re.I)
 
 def test_no_stale_object_mark_claims():
     artwork = read("artwork/ARTWORK_REGISTER.md").lower()
